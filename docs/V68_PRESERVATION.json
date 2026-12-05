@@ -1,0 +1,32 @@
+{
+  "collections": {
+    "courses": {
+      "count": 18,
+      "unchanged": true
+    },
+    "materials": {
+      "count": 240,
+      "unchanged": true
+    },
+    "tests": {
+      "count": 122,
+      "unchanged": true
+    },
+    "users": {
+      "count": 1,
+      "unchanged": true
+    },
+    "businessRequests": {
+      "count": 0,
+      "unchanged": true
+    },
+    "certificates": {
+      "count": 0,
+      "unchanged": true
+    }
+  },
+  "binaryAssetsChecked": 570,
+  "binaryAssetsUnchanged": 570,
+  "oneCQueueUnchanged": true,
+  "oneCQueueSha256": "092c9e04729c19b8373874087a32424f9e3a13ea19dd05e34eb8036c3a49fd75"
+}

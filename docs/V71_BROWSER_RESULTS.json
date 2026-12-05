@@ -1,0 +1,414 @@
+{
+  "transport": "Chromium with actual Node responses; navigation/storage and opaque-frame origins adapted. Actual cross-window postMessage, UI events, HTTP auth and persistence tested. Not native browser navigation.",
+  "checks": [
+    {
+      "test": "Owner authenticates at ordinary login",
+      "pass": true
+    },
+    {
+      "test": "Admin opens actual visual room by default",
+      "pass": true
+    },
+    {
+      "test": "Three pane editor: sections/canvas/properties",
+      "pass": true
+    },
+    {
+      "test": "All 11 pages, including hidden ones",
+      "pass": true
+    },
+    {
+      "test": "Eight immediately available property tabs",
+      "pass": true
+    },
+    {
+      "test": "Typing changes actual page before Save",
+      "pass": true
+    },
+    {
+      "test": "Draft has NOT been written automatically",
+      "pass": true
+    },
+    {
+      "test": "Visitors do not see local unsaved headline",
+      "pass": true
+    },
+    {
+      "test": "Double-click inline text updates stored editor model",
+      "pass": true
+    },
+    {
+      "test": "Font family preview",
+      "pass": true
+    },
+    {
+      "test": "Undo removes last spacing edit",
+      "pass": true
+    },
+    {
+      "test": "Redo restores spacing edit",
+      "pass": true
+    },
+    {
+      "test": "New block immediately exists in canvas",
+      "pass": true
+    },
+    {
+      "test": "Nested card array updates live page",
+      "pass": true
+    },
+    {
+      "test": "Card image chosen from actual media library",
+      "pass": true
+    },
+    {
+      "test": "Image uploaded to selected card",
+      "pass": true
+    },
+    {
+      "test": "Document reference rendered in selected block",
+      "pass": true
+    },
+    {
+      "test": "Unpublished document denies guest",
+      "pass": true
+    },
+    {
+      "test": "Video uploaded and embedded in selected block",
+      "pass": true
+    },
+    {
+      "test": "Unpublished video denies guest",
+      "pass": true
+    },
+    {
+      "test": "Up control changes section order",
+      "pass": true
+    },
+    {
+      "test": "Drag and drop moves block",
+      "pass": true
+    },
+    {
+      "test": "Disabled block remains visible in preview",
+      "pass": true
+    },
+    {
+      "test": "Server receives title/attachments/video",
+      "pass": true
+    },
+    {
+      "test": "Public site still unchanged after saving draft",
+      "pass": true
+    },
+    {
+      "test": "Publish stores changed section",
+      "pass": true
+    },
+    {
+      "test": "Published document accessible",
+      "pass": true
+    },
+    {
+      "test": "Published video accessible",
+      "pass": true
+    },
+    {
+      "test": "Wrong-origin message does not mark model dirty",
+      "pass": true
+    },
+    {
+      "test": "Page/block tree home",
+      "pass": true
+    },
+    {
+      "test": "Immediate style control home",
+      "pass": true
+    },
+    {
+      "test": "Immediate files control home",
+      "pass": true
+    },
+    {
+      "test": "Immediate video control home",
+      "pass": true
+    },
+    {
+      "test": "Page/block tree catalog",
+      "pass": true
+    },
+    {
+      "test": "Immediate style control catalog",
+      "pass": true
+    },
+    {
+      "test": "Immediate files control catalog",
+      "pass": true
+    },
+    {
+      "test": "Immediate video control catalog",
+      "pass": true
+    },
+    {
+      "test": "Page/block tree materials",
+      "pass": true
+    },
+    {
+      "test": "Immediate style control materials",
+      "pass": true
+    },
+    {
+      "test": "Immediate files control materials",
+      "pass": true
+    },
+    {
+      "test": "Immediate video control materials",
+      "pass": true
+    },
+    {
+      "test": "Page/block tree tests",
+      "pass": true
+    },
+    {
+      "test": "Immediate style control tests",
+      "pass": true
+    },
+    {
+      "test": "Immediate files control tests",
+      "pass": true
+    },
+    {
+      "test": "Immediate video control tests",
+      "pass": true
+    },
+    {
+      "test": "Page/block tree certificates",
+      "pass": true
+    },
+    {
+      "test": "Immediate style control certificates",
+      "pass": true
+    },
+    {
+      "test": "Immediate files control certificates",
+      "pass": true
+    },
+    {
+      "test": "Immediate video control certificates",
+      "pass": true
+    },
+    {
+      "test": "Page/block tree company",
+      "pass": true
+    },
+    {
+      "test": "Immediate style control company",
+      "pass": true
+    },
+    {
+      "test": "Immediate files control company",
+      "pass": true
+    },
+    {
+      "test": "Immediate video control company",
+      "pass": true
+    },
+    {
+      "test": "Page/block tree news",
+      "pass": true
+    },
+    {
+      "test": "Immediate style control news",
+      "pass": true
+    },
+    {
+      "test": "Immediate files control news",
+      "pass": true
+    },
+    {
+      "test": "Immediate video control news",
+      "pass": true
+    },
+    {
+      "test": "Page/block tree contacts",
+      "pass": true
+    },
+    {
+      "test": "Immediate style control contacts",
+      "pass": true
+    },
+    {
+      "test": "Immediate files control contacts",
+      "pass": true
+    },
+    {
+      "test": "Immediate video control contacts",
+      "pass": true
+    },
+    {
+      "test": "Page/block tree enterprise",
+      "pass": true
+    },
+    {
+      "test": "Immediate style control enterprise",
+      "pass": true
+    },
+    {
+      "test": "Immediate files control enterprise",
+      "pass": true
+    },
+    {
+      "test": "Immediate video control enterprise",
+      "pass": true
+    },
+    {
+      "test": "Page/block tree tenders",
+      "pass": true
+    },
+    {
+      "test": "Immediate style control tenders",
+      "pass": true
+    },
+    {
+      "test": "Immediate files control tenders",
+      "pass": true
+    },
+    {
+      "test": "Immediate video control tenders",
+      "pass": true
+    },
+    {
+      "test": "Page/block tree construction",
+      "pass": true
+    },
+    {
+      "test": "Immediate style control construction",
+      "pass": true
+    },
+    {
+      "test": "Immediate files control construction",
+      "pass": true
+    },
+    {
+      "test": "Immediate video control construction",
+      "pass": true
+    },
+    {
+      "test": "Contact data field appears",
+      "pass": true
+    },
+    {
+      "test": "Canvas viewport mobile",
+      "pass": true
+    },
+    {
+      "test": "Canvas viewport tablet",
+      "pass": true
+    },
+    {
+      "test": "Canvas viewport desktop",
+      "pass": true
+    },
+    {
+      "test": "No admin horizontal overflow 1920",
+      "pass": true
+    },
+    {
+      "test": "No admin horizontal overflow 1680",
+      "pass": true
+    },
+    {
+      "test": "No admin horizontal overflow 1440",
+      "pass": true
+    },
+    {
+      "test": "No admin horizontal overflow 1280",
+      "pass": true
+    },
+    {
+      "test": "No admin horizontal overflow 1024",
+      "pass": true
+    },
+    {
+      "test": "No admin horizontal overflow 768",
+      "pass": true
+    },
+    {
+      "test": "No admin horizontal overflow 390",
+      "pass": true
+    },
+    {
+      "test": "Mobile property panel opens",
+      "pass": true
+    },
+    {
+      "test": "Public certificates remain disabled",
+      "pass": true
+    },
+    {
+      "test": "Guest materials require login",
+      "pass": true
+    },
+    {
+      "test": "Guest tests require login",
+      "pass": true
+    },
+    {
+      "test": "New page selectable in visual room",
+      "pass": true
+    },
+    {
+      "test": "New page created in draft without publishing",
+      "pass": true
+    },
+    {
+      "test": "Unpublished page absent from public CMS",
+      "pass": true
+    },
+    {
+      "test": "New page now public",
+      "pass": true
+    },
+    {
+      "test": "New menu link persisted",
+      "pass": true
+    },
+    {
+      "test": "Restart/fresh process preserves new page",
+      "pass": true
+    },
+    {
+      "test": "Hide block removes published file access",
+      "pass": true
+    },
+    {
+      "test": "Hide block removes published video access",
+      "pass": true
+    },
+    {
+      "test": "Student denied admin room",
+      "pass": true
+    },
+    {
+      "test": "Student denied draft API",
+      "pass": true
+    },
+    {
+      "test": "Temporary owner kept behind password replacement",
+      "pass": true
+    },
+    {
+      "test": "Completing first password change opens real room",
+      "pass": true
+    },
+    {
+      "test": "Dragging boundary changes min-height input",
+      "pass": true
+    },
+    {
+      "test": "No JavaScript exceptions",
+      "pass": true
+    }
+  ],
+  "errors": []
+}

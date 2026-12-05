@@ -1,0 +1,44 @@
+{
+  "basisArchive": "KAMIRAN_v70_site.zip",
+  "version": "71.0.0",
+  "cmsSchemaVersion": 70,
+  "files": [
+    {
+      "path": "runtime/cms.json",
+      "unchanged": true,
+      "sha256": "beadbd31774eb83c2716e587c2325a0141cac052c25b42af1a4db30127c141e2"
+    },
+    {
+      "path": "runtime/one_c_queue.json",
+      "unchanged": true,
+      "sha256": "092c9e04729c19b8373874087a32424f9e3a13ea19dd05e34eb8036c3a49fd75"
+    },
+    {
+      "path": "src/default-cms.json",
+      "unchanged": true,
+      "sha256": "189a42aeba0afbae2d2855791ac393dc414ccd77e852461005139be1e01abb12"
+    },
+    {
+      "path": "src/access-control.js",
+      "unchanged": true,
+      "sha256": "a3ac5284cf8b001d9828ba4ba981551fa3fd5f75af57607e9b478dd0463c31fb"
+    },
+    {
+      "path": "src/editor.js",
+      "unchanged": true,
+      "sha256": "5741ce2d0593ed57efb0b29983267941c3453210862a662fc08f8ef22e36f228"
+    },
+    {
+      "path": "src/studio-api.js",
+      "unchanged": true,
+      "sha256": "368beb346b761366bd5995c9cc586abb41a0b615575a2d2e47959ffb635681e1"
+    },
+    {
+      "path": "src/enterprise-api.js",
+      "unchanged": true,
+      "sha256": "7fea66b24834fa52ce7a4927e8343e05b76d5d37291dbfdd5ca31e14e0cb4b1d"
+    }
+  ],
+  "unchangedMediaAndDocuments": 693,
+  "totalMediaAndDocuments": 693
+}

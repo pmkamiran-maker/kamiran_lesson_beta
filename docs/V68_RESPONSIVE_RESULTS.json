@@ -1,0 +1,2680 @@
+{
+  "pass": true,
+  "checks": [
+    {
+      "role": "guest",
+      "lang": "tm",
+      "route": "/",
+      "width": 1600,
+      "pass": true,
+      "metrics": {
+        "width": 1600,
+        "scrollWidth": 1585,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 174.59375,
+        "mainTop": 174.59375,
+        "headerBottom": 174.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "guest",
+      "lang": "tm",
+      "route": "/",
+      "width": 1366,
+      "pass": true,
+      "metrics": {
+        "width": 1366,
+        "scrollWidth": 1351,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 174.59375,
+        "mainTop": 174.59375,
+        "headerBottom": 174.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "guest",
+      "lang": "tm",
+      "route": "/",
+      "width": 1024,
+      "pass": true,
+      "metrics": {
+        "width": 1024,
+        "scrollWidth": 1009,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 164.59375,
+        "mainTop": 164.59375,
+        "headerBottom": 164.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "guest",
+      "lang": "tm",
+      "route": "/",
+      "width": 768,
+      "pass": true,
+      "metrics": {
+        "width": 768,
+        "scrollWidth": 753,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 116.59375,
+        "mainTop": 116.59375,
+        "headerBottom": 116.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "guest",
+      "lang": "tm",
+      "route": "/",
+      "width": 390,
+      "pass": true,
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 375,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 116.59375,
+        "mainTop": 116.59375,
+        "headerBottom": 116.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "guest",
+      "lang": "tm",
+      "route": "/",
+      "width": 320,
+      "pass": true,
+      "metrics": {
+        "width": 320,
+        "scrollWidth": 305,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 116.59375,
+        "mainTop": 116.59375,
+        "headerBottom": 116.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "guest",
+      "lang": "tm",
+      "route": "/tenders",
+      "width": 1600,
+      "pass": true,
+      "metrics": {
+        "width": 1600,
+        "scrollWidth": 1585,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 174.59375,
+        "mainTop": 174.59375,
+        "headerBottom": 174.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "guest",
+      "lang": "tm",
+      "route": "/tenders",
+      "width": 1366,
+      "pass": true,
+      "metrics": {
+        "width": 1366,
+        "scrollWidth": 1351,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 174.59375,
+        "mainTop": 174.59375,
+        "headerBottom": 174.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "guest",
+      "lang": "tm",
+      "route": "/tenders",
+      "width": 1024,
+      "pass": true,
+      "metrics": {
+        "width": 1024,
+        "scrollWidth": 1009,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 164.59375,
+        "mainTop": 164.59375,
+        "headerBottom": 164.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "guest",
+      "lang": "tm",
+      "route": "/tenders",
+      "width": 768,
+      "pass": true,
+      "metrics": {
+        "width": 768,
+        "scrollWidth": 753,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 116.59375,
+        "mainTop": 116.59375,
+        "headerBottom": 116.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "guest",
+      "lang": "tm",
+      "route": "/tenders",
+      "width": 390,
+      "pass": true,
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 375,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 116.59375,
+        "mainTop": 116.59375,
+        "headerBottom": 116.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "guest",
+      "lang": "tm",
+      "route": "/tenders",
+      "width": 320,
+      "pass": true,
+      "metrics": {
+        "width": 320,
+        "scrollWidth": 305,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 116.59375,
+        "mainTop": 116.59375,
+        "headerBottom": 116.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "guest",
+      "lang": "ru",
+      "route": "/",
+      "width": 1600,
+      "pass": true,
+      "metrics": {
+        "width": 1600,
+        "scrollWidth": 1585,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 174.59375,
+        "mainTop": 174.59375,
+        "headerBottom": 174.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "guest",
+      "lang": "ru",
+      "route": "/",
+      "width": 1366,
+      "pass": true,
+      "metrics": {
+        "width": 1366,
+        "scrollWidth": 1351,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 174.59375,
+        "mainTop": 174.59375,
+        "headerBottom": 174.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "guest",
+      "lang": "ru",
+      "route": "/",
+      "width": 1024,
+      "pass": true,
+      "metrics": {
+        "width": 1024,
+        "scrollWidth": 1009,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 164.59375,
+        "mainTop": 164.59375,
+        "headerBottom": 164.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "guest",
+      "lang": "ru",
+      "route": "/",
+      "width": 768,
+      "pass": true,
+      "metrics": {
+        "width": 768,
+        "scrollWidth": 753,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 116.59375,
+        "mainTop": 116.59375,
+        "headerBottom": 116.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "guest",
+      "lang": "ru",
+      "route": "/",
+      "width": 390,
+      "pass": true,
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 375,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 116.59375,
+        "mainTop": 116.59375,
+        "headerBottom": 116.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "guest",
+      "lang": "ru",
+      "route": "/",
+      "width": 320,
+      "pass": true,
+      "metrics": {
+        "width": 320,
+        "scrollWidth": 305,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 116.59375,
+        "mainTop": 116.59375,
+        "headerBottom": 116.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "guest",
+      "lang": "ru",
+      "route": "/tenders",
+      "width": 1600,
+      "pass": true,
+      "metrics": {
+        "width": 1600,
+        "scrollWidth": 1585,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 174.59375,
+        "mainTop": 174.59375,
+        "headerBottom": 174.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "guest",
+      "lang": "ru",
+      "route": "/tenders",
+      "width": 1366,
+      "pass": true,
+      "metrics": {
+        "width": 1366,
+        "scrollWidth": 1351,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 174.59375,
+        "mainTop": 174.59375,
+        "headerBottom": 174.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "guest",
+      "lang": "ru",
+      "route": "/tenders",
+      "width": 1024,
+      "pass": true,
+      "metrics": {
+        "width": 1024,
+        "scrollWidth": 1009,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 164.59375,
+        "mainTop": 164.59375,
+        "headerBottom": 164.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "guest",
+      "lang": "ru",
+      "route": "/tenders",
+      "width": 768,
+      "pass": true,
+      "metrics": {
+        "width": 768,
+        "scrollWidth": 753,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 116.59375,
+        "mainTop": 116.59375,
+        "headerBottom": 116.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "guest",
+      "lang": "ru",
+      "route": "/tenders",
+      "width": 390,
+      "pass": true,
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 375,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 116.59375,
+        "mainTop": 116.59375,
+        "headerBottom": 116.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "guest",
+      "lang": "ru",
+      "route": "/tenders",
+      "width": 320,
+      "pass": true,
+      "metrics": {
+        "width": 320,
+        "scrollWidth": 305,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 116.59375,
+        "mainTop": 116.59375,
+        "headerBottom": 116.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "guest",
+      "lang": "en",
+      "route": "/",
+      "width": 1600,
+      "pass": true,
+      "metrics": {
+        "width": 1600,
+        "scrollWidth": 1585,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 174.59375,
+        "mainTop": 174.59375,
+        "headerBottom": 174.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "guest",
+      "lang": "en",
+      "route": "/",
+      "width": 1366,
+      "pass": true,
+      "metrics": {
+        "width": 1366,
+        "scrollWidth": 1351,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 174.59375,
+        "mainTop": 174.59375,
+        "headerBottom": 174.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "guest",
+      "lang": "en",
+      "route": "/",
+      "width": 1024,
+      "pass": true,
+      "metrics": {
+        "width": 1024,
+        "scrollWidth": 1009,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 164.59375,
+        "mainTop": 164.59375,
+        "headerBottom": 164.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "guest",
+      "lang": "en",
+      "route": "/",
+      "width": 768,
+      "pass": true,
+      "metrics": {
+        "width": 768,
+        "scrollWidth": 753,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 116.59375,
+        "mainTop": 116.59375,
+        "headerBottom": 116.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "guest",
+      "lang": "en",
+      "route": "/",
+      "width": 390,
+      "pass": true,
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 375,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 116.59375,
+        "mainTop": 116.59375,
+        "headerBottom": 116.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "guest",
+      "lang": "en",
+      "route": "/",
+      "width": 320,
+      "pass": true,
+      "metrics": {
+        "width": 320,
+        "scrollWidth": 305,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 116.59375,
+        "mainTop": 116.59375,
+        "headerBottom": 116.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "guest",
+      "lang": "en",
+      "route": "/tenders",
+      "width": 1600,
+      "pass": true,
+      "metrics": {
+        "width": 1600,
+        "scrollWidth": 1585,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 174.59375,
+        "mainTop": 174.59375,
+        "headerBottom": 174.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "guest",
+      "lang": "en",
+      "route": "/tenders",
+      "width": 1366,
+      "pass": true,
+      "metrics": {
+        "width": 1366,
+        "scrollWidth": 1351,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 174.59375,
+        "mainTop": 174.59375,
+        "headerBottom": 174.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "guest",
+      "lang": "en",
+      "route": "/tenders",
+      "width": 1024,
+      "pass": true,
+      "metrics": {
+        "width": 1024,
+        "scrollWidth": 1009,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 164.59375,
+        "mainTop": 164.59375,
+        "headerBottom": 164.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "guest",
+      "lang": "en",
+      "route": "/tenders",
+      "width": 768,
+      "pass": true,
+      "metrics": {
+        "width": 768,
+        "scrollWidth": 753,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 116.59375,
+        "mainTop": 116.59375,
+        "headerBottom": 116.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "guest",
+      "lang": "en",
+      "route": "/tenders",
+      "width": 390,
+      "pass": true,
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 375,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 116.59375,
+        "mainTop": 116.59375,
+        "headerBottom": 116.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "guest",
+      "lang": "en",
+      "route": "/tenders",
+      "width": 320,
+      "pass": true,
+      "metrics": {
+        "width": 320,
+        "scrollWidth": 305,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 116.59375,
+        "mainTop": 116.59375,
+        "headerBottom": 116.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "tm",
+      "route": "/",
+      "width": 1600,
+      "pass": true,
+      "metrics": {
+        "width": 1600,
+        "scrollWidth": 1585,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 174.59375,
+        "mainTop": 174.59375,
+        "headerBottom": 174.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "tm",
+      "route": "/",
+      "width": 1366,
+      "pass": true,
+      "metrics": {
+        "width": 1366,
+        "scrollWidth": 1351,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 174.59375,
+        "mainTop": 174.59375,
+        "headerBottom": 174.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "tm",
+      "route": "/",
+      "width": 1024,
+      "pass": true,
+      "metrics": {
+        "width": 1024,
+        "scrollWidth": 1009,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 202.1875,
+        "mainTop": 202.1875,
+        "headerBottom": 202.1875,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "tm",
+      "route": "/",
+      "width": 768,
+      "pass": true,
+      "metrics": {
+        "width": 768,
+        "scrollWidth": 753,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 151.734375,
+        "mainTop": 151.734375,
+        "headerBottom": 151.734375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "tm",
+      "route": "/",
+      "width": 390,
+      "pass": true,
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 375,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 151.734375,
+        "mainTop": 151.734375,
+        "headerBottom": 151.734375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "tm",
+      "route": "/",
+      "width": 320,
+      "pass": true,
+      "metrics": {
+        "width": 320,
+        "scrollWidth": 305,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 151.734375,
+        "mainTop": 151.734375,
+        "headerBottom": 151.734375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "tm",
+      "route": "/tenders",
+      "width": 1600,
+      "pass": true,
+      "metrics": {
+        "width": 1600,
+        "scrollWidth": 1585,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 174.59375,
+        "mainTop": 174.59375,
+        "headerBottom": 174.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "tm",
+      "route": "/tenders",
+      "width": 1366,
+      "pass": true,
+      "metrics": {
+        "width": 1366,
+        "scrollWidth": 1351,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 174.59375,
+        "mainTop": 174.59375,
+        "headerBottom": 174.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "tm",
+      "route": "/tenders",
+      "width": 1024,
+      "pass": true,
+      "metrics": {
+        "width": 1024,
+        "scrollWidth": 1009,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 202.1875,
+        "mainTop": 202.1875,
+        "headerBottom": 202.1875,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "tm",
+      "route": "/tenders",
+      "width": 768,
+      "pass": true,
+      "metrics": {
+        "width": 768,
+        "scrollWidth": 753,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 151.734375,
+        "mainTop": 151.734375,
+        "headerBottom": 151.734375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "tm",
+      "route": "/tenders",
+      "width": 390,
+      "pass": true,
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 375,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 151.734375,
+        "mainTop": 151.734375,
+        "headerBottom": 151.734375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "tm",
+      "route": "/tenders",
+      "width": 320,
+      "pass": true,
+      "metrics": {
+        "width": 320,
+        "scrollWidth": 305,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 151.734375,
+        "mainTop": 151.734375,
+        "headerBottom": 151.734375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "tm",
+      "route": "/dashboard",
+      "width": 1600,
+      "pass": true,
+      "metrics": {
+        "width": 1600,
+        "scrollWidth": 1585,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 174.59375,
+        "mainTop": 174.59375,
+        "headerBottom": 174.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "tm",
+      "route": "/dashboard",
+      "width": 1366,
+      "pass": true,
+      "metrics": {
+        "width": 1366,
+        "scrollWidth": 1351,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 174.59375,
+        "mainTop": 174.59375,
+        "headerBottom": 174.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "tm",
+      "route": "/dashboard",
+      "width": 1024,
+      "pass": true,
+      "metrics": {
+        "width": 1024,
+        "scrollWidth": 1009,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 202.1875,
+        "mainTop": 202.1875,
+        "headerBottom": 202.1875,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "tm",
+      "route": "/dashboard",
+      "width": 768,
+      "pass": true,
+      "metrics": {
+        "width": 768,
+        "scrollWidth": 753,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 151.734375,
+        "mainTop": 151.734375,
+        "headerBottom": 151.734375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "tm",
+      "route": "/dashboard",
+      "width": 390,
+      "pass": true,
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 375,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 151.734375,
+        "mainTop": 151.734375,
+        "headerBottom": 151.734375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "tm",
+      "route": "/dashboard",
+      "width": 320,
+      "pass": true,
+      "metrics": {
+        "width": 320,
+        "scrollWidth": 305,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 151.734375,
+        "mainTop": 151.734375,
+        "headerBottom": 151.734375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "ru",
+      "route": "/",
+      "width": 1600,
+      "pass": true,
+      "metrics": {
+        "width": 1600,
+        "scrollWidth": 1585,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 174.59375,
+        "mainTop": 174.59375,
+        "headerBottom": 174.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "ru",
+      "route": "/",
+      "width": 1366,
+      "pass": true,
+      "metrics": {
+        "width": 1366,
+        "scrollWidth": 1351,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 174.59375,
+        "mainTop": 174.59375,
+        "headerBottom": 174.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "ru",
+      "route": "/",
+      "width": 1024,
+      "pass": true,
+      "metrics": {
+        "width": 1024,
+        "scrollWidth": 1009,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 202.1875,
+        "mainTop": 202.1875,
+        "headerBottom": 202.1875,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "ru",
+      "route": "/",
+      "width": 768,
+      "pass": true,
+      "metrics": {
+        "width": 768,
+        "scrollWidth": 753,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 151.734375,
+        "mainTop": 151.734375,
+        "headerBottom": 151.734375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "ru",
+      "route": "/",
+      "width": 390,
+      "pass": true,
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 375,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 151.734375,
+        "mainTop": 151.734375,
+        "headerBottom": 151.734375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "ru",
+      "route": "/",
+      "width": 320,
+      "pass": true,
+      "metrics": {
+        "width": 320,
+        "scrollWidth": 305,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 151.734375,
+        "mainTop": 151.734375,
+        "headerBottom": 151.734375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "ru",
+      "route": "/tenders",
+      "width": 1600,
+      "pass": true,
+      "metrics": {
+        "width": 1600,
+        "scrollWidth": 1585,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 174.59375,
+        "mainTop": 174.59375,
+        "headerBottom": 174.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "ru",
+      "route": "/tenders",
+      "width": 1366,
+      "pass": true,
+      "metrics": {
+        "width": 1366,
+        "scrollWidth": 1351,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 174.59375,
+        "mainTop": 174.59375,
+        "headerBottom": 174.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "ru",
+      "route": "/tenders",
+      "width": 1024,
+      "pass": true,
+      "metrics": {
+        "width": 1024,
+        "scrollWidth": 1009,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 202.1875,
+        "mainTop": 202.1875,
+        "headerBottom": 202.1875,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "ru",
+      "route": "/tenders",
+      "width": 768,
+      "pass": true,
+      "metrics": {
+        "width": 768,
+        "scrollWidth": 753,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 151.734375,
+        "mainTop": 151.734375,
+        "headerBottom": 151.734375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "ru",
+      "route": "/tenders",
+      "width": 390,
+      "pass": true,
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 375,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 151.734375,
+        "mainTop": 151.734375,
+        "headerBottom": 151.734375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "ru",
+      "route": "/tenders",
+      "width": 320,
+      "pass": true,
+      "metrics": {
+        "width": 320,
+        "scrollWidth": 305,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 151.734375,
+        "mainTop": 151.734375,
+        "headerBottom": 151.734375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "ru",
+      "route": "/dashboard",
+      "width": 1600,
+      "pass": true,
+      "metrics": {
+        "width": 1600,
+        "scrollWidth": 1585,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 174.59375,
+        "mainTop": 174.59375,
+        "headerBottom": 174.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "ru",
+      "route": "/dashboard",
+      "width": 1366,
+      "pass": true,
+      "metrics": {
+        "width": 1366,
+        "scrollWidth": 1351,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 174.59375,
+        "mainTop": 174.59375,
+        "headerBottom": 174.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "ru",
+      "route": "/dashboard",
+      "width": 1024,
+      "pass": true,
+      "metrics": {
+        "width": 1024,
+        "scrollWidth": 1009,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 202.1875,
+        "mainTop": 202.1875,
+        "headerBottom": 202.1875,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "ru",
+      "route": "/dashboard",
+      "width": 768,
+      "pass": true,
+      "metrics": {
+        "width": 768,
+        "scrollWidth": 753,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 151.734375,
+        "mainTop": 151.734375,
+        "headerBottom": 151.734375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "ru",
+      "route": "/dashboard",
+      "width": 390,
+      "pass": true,
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 375,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 151.734375,
+        "mainTop": 151.734375,
+        "headerBottom": 151.734375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "ru",
+      "route": "/dashboard",
+      "width": 320,
+      "pass": true,
+      "metrics": {
+        "width": 320,
+        "scrollWidth": 305,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 151.734375,
+        "mainTop": 151.734375,
+        "headerBottom": 151.734375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "en",
+      "route": "/",
+      "width": 1600,
+      "pass": true,
+      "metrics": {
+        "width": 1600,
+        "scrollWidth": 1585,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 174.59375,
+        "mainTop": 174.59375,
+        "headerBottom": 174.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "en",
+      "route": "/",
+      "width": 1366,
+      "pass": true,
+      "metrics": {
+        "width": 1366,
+        "scrollWidth": 1351,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 174.59375,
+        "mainTop": 174.59375,
+        "headerBottom": 174.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "en",
+      "route": "/",
+      "width": 1024,
+      "pass": true,
+      "metrics": {
+        "width": 1024,
+        "scrollWidth": 1009,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 202.1875,
+        "mainTop": 202.1875,
+        "headerBottom": 202.1875,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "en",
+      "route": "/",
+      "width": 768,
+      "pass": true,
+      "metrics": {
+        "width": 768,
+        "scrollWidth": 753,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 151.734375,
+        "mainTop": 151.734375,
+        "headerBottom": 151.734375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "en",
+      "route": "/",
+      "width": 390,
+      "pass": true,
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 375,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 151.734375,
+        "mainTop": 151.734375,
+        "headerBottom": 151.734375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "en",
+      "route": "/",
+      "width": 320,
+      "pass": true,
+      "metrics": {
+        "width": 320,
+        "scrollWidth": 305,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 151.734375,
+        "mainTop": 151.734375,
+        "headerBottom": 151.734375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "en",
+      "route": "/tenders",
+      "width": 1600,
+      "pass": true,
+      "metrics": {
+        "width": 1600,
+        "scrollWidth": 1585,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 174.59375,
+        "mainTop": 174.59375,
+        "headerBottom": 174.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "en",
+      "route": "/tenders",
+      "width": 1366,
+      "pass": true,
+      "metrics": {
+        "width": 1366,
+        "scrollWidth": 1351,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 174.59375,
+        "mainTop": 174.59375,
+        "headerBottom": 174.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "en",
+      "route": "/tenders",
+      "width": 1024,
+      "pass": true,
+      "metrics": {
+        "width": 1024,
+        "scrollWidth": 1009,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 202.1875,
+        "mainTop": 202.1875,
+        "headerBottom": 202.1875,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "en",
+      "route": "/tenders",
+      "width": 768,
+      "pass": true,
+      "metrics": {
+        "width": 768,
+        "scrollWidth": 753,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 151.734375,
+        "mainTop": 151.734375,
+        "headerBottom": 151.734375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "en",
+      "route": "/tenders",
+      "width": 390,
+      "pass": true,
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 375,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 151.734375,
+        "mainTop": 151.734375,
+        "headerBottom": 151.734375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "en",
+      "route": "/tenders",
+      "width": 320,
+      "pass": true,
+      "metrics": {
+        "width": 320,
+        "scrollWidth": 305,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 151.734375,
+        "mainTop": 151.734375,
+        "headerBottom": 151.734375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "en",
+      "route": "/dashboard",
+      "width": 1600,
+      "pass": true,
+      "metrics": {
+        "width": 1600,
+        "scrollWidth": 1585,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 174.59375,
+        "mainTop": 174.59375,
+        "headerBottom": 174.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "en",
+      "route": "/dashboard",
+      "width": 1366,
+      "pass": true,
+      "metrics": {
+        "width": 1366,
+        "scrollWidth": 1351,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 174.59375,
+        "mainTop": 174.59375,
+        "headerBottom": 174.59375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "en",
+      "route": "/dashboard",
+      "width": 1024,
+      "pass": true,
+      "metrics": {
+        "width": 1024,
+        "scrollWidth": 1009,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 202.1875,
+        "mainTop": 202.1875,
+        "headerBottom": 202.1875,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "en",
+      "route": "/dashboard",
+      "width": 768,
+      "pass": true,
+      "metrics": {
+        "width": 768,
+        "scrollWidth": 753,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 151.734375,
+        "mainTop": 151.734375,
+        "headerBottom": 151.734375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "en",
+      "route": "/dashboard",
+      "width": 390,
+      "pass": true,
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 375,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 151.734375,
+        "mainTop": 151.734375,
+        "headerBottom": 151.734375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "owner",
+      "lang": "en",
+      "route": "/dashboard",
+      "width": 320,
+      "pass": true,
+      "metrics": {
+        "width": 320,
+        "scrollWidth": 305,
+        "nav": true,
+        "linksAboveControls": true,
+        "profile": true,
+        "headerHeight": 151.734375,
+        "mainTop": 151.734375,
+        "headerBottom": 151.734375,
+        "privateLinks": [
+          "/",
+          "/catalog",
+          "/materials",
+          "/tests",
+          "/certificates",
+          "/company",
+          "/enterprise",
+          "/tenders",
+          "/construction",
+          "/news",
+          "/contacts"
+        ]
+      }
+    },
+    {
+      "role": "admin-editor",
+      "width": 1366,
+      "pass": true,
+      "metrics": {
+        "width": 1366,
+        "scrollWidth": 1351
+      }
+    },
+    {
+      "role": "admin-editor",
+      "width": 1024,
+      "pass": true,
+      "metrics": {
+        "width": 1024,
+        "scrollWidth": 1009
+      }
+    },
+    {
+      "role": "admin-editor",
+      "width": 768,
+      "pass": true,
+      "metrics": {
+        "width": 768,
+        "scrollWidth": 753
+      }
+    },
+    {
+      "role": "admin-editor",
+      "width": 390,
+      "pass": true,
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 375
+      }
+    },
+    {
+      "role": "admin-editor",
+      "width": 320,
+      "pass": true,
+      "metrics": {
+        "width": 320,
+        "scrollWidth": 305
+      }
+    }
+  ],
+  "errors": [],
+  "method": "Actual HTML/CSS/JS via local transport in Chromium; no native navigation/physical-device test."
+}

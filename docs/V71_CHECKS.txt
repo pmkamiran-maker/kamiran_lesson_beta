@@ -1,0 +1,185 @@
+
+> kamiran-v71-visual-builder@71.0.0 verify
+> npm run check && npm run smoke && npm run asset:audit && npm run verify:accounts && npm run verify:enterprise && npm run verify:studio && npm run verify:editor && npm run verify:canvas
+
+
+> kamiran-v71-visual-builder@71.0.0 check
+> node --check server.js && node --check src/access-control.js && node --check public/js/app.js && node --check public/js/admin.js && node --check scripts/smoke-test.js && node --check scripts/asset-audit.js && node --check scripts/accounts-test.js && node --check src/enterprise.js && node --check src/enterprise-api.js && node --check scripts/enterprise-test.js && node --check src/studio.js && node --check src/studio-api.js && node --check public/js/cms-layout.js && node --check scripts/studio-test.js && node --check scripts/test-fixture.js && node --check src/editor.js && node --check public/js/editor-schema.js && node --check scripts/editor-test.js && node --check public/js/visual-builder.js && node --check public/js/visual-canvas.js && node --check scripts/visual-bridge-test.js
+
+
+> kamiran-v71-visual-builder@71.0.0 smoke
+> node scripts/smoke-test.js
+
+Smoke OK
+/:200 | /catalog:200 | /courses/c01:200 | /enterprise:200 | /tenders:200 | /construction:200 | /company:200 | /news:200 | /contacts:200 | /login:200 | /register:200 | /dashboard:200 | /health:200 | /api/cms:200 | /api/auth/status:200 | /tests:302 | /tests/t01:302 | /admin:302 | /materials:302 | /certificates:404 | /online:404 | /online/demo:404 | /videos:404 | /videos/demo:404 | /teaching:404 | /teaching/demo:404 | /api/online/status:404 | /api/admin/online-tests/restore:404
+CMS: courses=18, materials=0, publicTests=0, privateTests=122, news=6, default=tm, hero=5
+
+> kamiran-v71-visual-builder@71.0.0 asset:audit
+> node scripts/asset-audit.js
+
+KÄMIRAN v70 — retained photo/CMS asset audit
+  OK  43 external Adobe Stock photographs are locally stored and documented
+  OK  43 external files have 43 unique SHA-256 hashes
+  OK  src/default-cms.json: preserved 18 programmes / 240 materials / 122 tests / 6 news and TM default
+  OK  src/default-cms.json: five unique real-photo hero slides, 10-second interval
+  OK  src/default-cms.json: page heroes, Why cards and Resources use real external photographs
+  OK  src/default-cms.json: all 18 programmes have unique thematic real-photo covers
+  OK  src/default-cms.json: 240 materials mapped to 18 semantic photographic families
+  OK  src/default-cms.json: 122 tests have thematic photographic covers
+  OK  src/default-cms.json: six news cards have six unique related photographs
+  OK  src/default-cms.json: supplied KÄMIRAN certificate reference is registered with demo number 0000000
+  OK  src/default-cms.json: retired routes remain disabled and media library includes external photos
+  OK  runtime/cms.json: editable runtime checked (18 courses, 240 materials, 122 tests, 37 local images); not overwritten
+  OK  Tender hero, three process cards and industry block use documented existing photographs
+  OK  app.js contains slider, real-photo tests, certificate mockup and expanded company page
+  OK  CSS contains preserved certificate/photo cards and v65 responsive slider layouts
+  OK  1C queue preserved, SHA-256 092c9e04729c19b8373874087a32424f9e3a13ea19dd05e34eb8036c3a49fd75
+Asset audit PASS: 16 checks, 0 warnings
+
+> kamiran-v71-visual-builder@71.0.0 verify:accounts
+> node scripts/accounts-test.js
+
+v66: local owner account created. Sign in through /login; change the initial password before production.
+Accounts/RBAC integration: PASS (134 assertions). Original runtime untouched.
+
+> kamiran-v71-visual-builder@71.0.0 verify:enterprise
+> node scripts/enterprise-test.js
+
+Enterprise/CMS/materials integration PASS: 85 assertions. Temporary runtime only.
+
+> kamiran-v71-visual-builder@71.0.0 verify:studio
+> node scripts/studio-test.js
+
+Studio v68 integration PASS: 56 assertions. Real HTTP, temporary runtime.
+
+> kamiran-v71-visual-builder@71.0.0 verify:editor
+> node scripts/editor-test.js
+
+v70 complete-editor integration PASS: 127 assertions. Native HTTP and restart, temporary runtime.
+
+> kamiran-v71-visual-builder@71.0.0 verify:canvas
+> node scripts/visual-bridge-test.js
+
+PASS Other origins rejected
+PASS Other window rejected
+PASS Unrelated channel ignored
+PASS Unauthenticated preview ignored
+PASS Ordinary student cannot enable editor
+PASS Public page cannot activate editor
+PASS Standalone page cannot activate bridge
+PASS Ordinary draft preview not editable by bridge
+PASS Authorized canvas applies content
+PASS Session permissions cannot be overwritten
+PASS Users cannot be overwritten from canvas
+PASS Only supported language applied
+Visual bridge PASS: 12 assertions. Actual origin/source checks, isolated VM.
+
+
+--- UI / visual builder ---
+
+> kamiran-v71-visual-builder@71.0.0 verify:visual
+> python scripts/visual-builder-browser-test.py
+
+PASS Owner authenticates at ordinary login
+PASS Admin opens actual visual room by default
+PASS Three pane editor: sections/canvas/properties
+PASS All 11 pages, including hidden ones
+PASS Eight immediately available property tabs
+PASS Typing changes actual page before Save
+PASS Draft has NOT been written automatically
+PASS Visitors do not see local unsaved headline
+PASS Double-click inline text updates stored editor model
+PASS Font family preview
+PASS Undo removes last spacing edit
+PASS Redo restores spacing edit
+PASS New block immediately exists in canvas
+PASS Nested card array updates live page
+PASS Card image chosen from actual media library
+PASS Image uploaded to selected card
+PASS Document reference rendered in selected block
+PASS Unpublished document denies guest
+PASS Video uploaded and embedded in selected block
+PASS Unpublished video denies guest
+PASS Up control changes section order
+PASS Drag and drop moves block
+PASS Disabled block remains visible in preview
+PASS Server receives title/attachments/video
+PASS Public site still unchanged after saving draft
+PASS Publish stores changed section
+PASS Published document accessible
+PASS Published video accessible
+PASS Wrong-origin message does not mark model dirty
+PASS Page/block tree home
+PASS Immediate style control home
+PASS Immediate files control home
+PASS Immediate video control home
+PASS Page/block tree catalog
+PASS Immediate style control catalog
+PASS Immediate files control catalog
+PASS Immediate video control catalog
+PASS Page/block tree materials
+PASS Immediate style control materials
+PASS Immediate files control materials
+PASS Immediate video control materials
+PASS Page/block tree tests
+PASS Immediate style control tests
+PASS Immediate files control tests
+PASS Immediate video control tests
+PASS Page/block tree certificates
+PASS Immediate style control certificates
+PASS Immediate files control certificates
+PASS Immediate video control certificates
+PASS Page/block tree company
+PASS Immediate style control company
+PASS Immediate files control company
+PASS Immediate video control company
+PASS Page/block tree news
+PASS Immediate style control news
+PASS Immediate files control news
+PASS Immediate video control news
+PASS Page/block tree contacts
+PASS Immediate style control contacts
+PASS Immediate files control contacts
+PASS Immediate video control contacts
+PASS Page/block tree enterprise
+PASS Immediate style control enterprise
+PASS Immediate files control enterprise
+PASS Immediate video control enterprise
+PASS Page/block tree tenders
+PASS Immediate style control tenders
+PASS Immediate files control tenders
+PASS Immediate video control tenders
+PASS Page/block tree construction
+PASS Immediate style control construction
+PASS Immediate files control construction
+PASS Immediate video control construction
+PASS Contact data field appears
+PASS Canvas viewport mobile
+PASS Canvas viewport tablet
+PASS Canvas viewport desktop
+PASS No admin horizontal overflow 1920
+PASS No admin horizontal overflow 1680
+PASS No admin horizontal overflow 1440
+PASS No admin horizontal overflow 1280
+PASS No admin horizontal overflow 1024
+PASS No admin horizontal overflow 768
+PASS No admin horizontal overflow 390
+PASS Mobile property panel opens
+PASS Public certificates remain disabled
+PASS Guest materials require login
+PASS Guest tests require login
+PASS New page selectable in visual room
+PASS New page created in draft without publishing
+PASS Unpublished page absent from public CMS
+PASS New page now public
+PASS New menu link persisted
+PASS Restart/fresh process preserves new page
+PASS Hide block removes published file access
+PASS Hide block removes published video access
+PASS Student denied admin room
+PASS Student denied draft API
+PASS Temporary owner kept behind password replacement
+PASS Completing first password change opens real room
+PASS Dragging boundary changes min-height input
+PASS No JavaScript exceptions
+RESULT 102 checks 0 errors

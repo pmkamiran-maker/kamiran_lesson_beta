@@ -1,0 +1,501 @@
+PASS All 11 pages directly selectable in admin
+PASS Each page has a direct sidebar entry
+PASS Public certificates flagged off in admin
+PASS Actual draft HTML renders in preview
+PASS Certificate nav absent from public DOM
+PASS Header stays in one row without overlap
+PASS Builder selects page home
+PASS Seven editor tabs home
+PASS Font and dimensions home
+PASS Video upload available home
+PASS Builder selects page catalog
+PASS Seven editor tabs catalog
+PASS Font and dimensions catalog
+PASS Video upload available catalog
+PASS Builder selects page company
+PASS Seven editor tabs company
+PASS Font and dimensions company
+PASS Video upload available company
+PASS Builder selects page enterprise
+PASS Seven editor tabs enterprise
+PASS Font and dimensions enterprise
+PASS Video upload available enterprise
+PASS Builder selects page tenders
+PASS Seven editor tabs tenders
+PASS Font and dimensions tenders
+PASS Video upload available tenders
+PASS Builder selects page construction
+PASS Seven editor tabs construction
+PASS Font and dimensions construction
+PASS Video upload available construction
+PASS Builder selects page news
+PASS Seven editor tabs news
+PASS Font and dimensions news
+PASS Video upload available news
+PASS Builder selects page contacts
+PASS Seven editor tabs contacts
+PASS Font and dimensions contacts
+PASS Video upload available contacts
+PASS Builder selects page certificates
+PASS Seven editor tabs certificates
+PASS Font and dimensions certificates
+PASS Video upload available certificates
+PASS Each tender card is individually editable
+PASS Image physically uploaded through picker
+PASS Document attached to section
+PASS Video uploaded through browser controls
+PASS Unpublished video blocked to guests
+PASS Draft stored on server
+PASS Unpublished content not visible
+PASS Published heading visible
+PASS Published font actually applied
+PASS Image height actually applied
+PASS Published array item visible
+PASS Document accessible after publish
+PASS Video accessible after publish
+PASS Video element rendered in actual section
+PASS Browser can decode uploaded WebM container
+PASS Reopened font retained
+PASS Actual contact phone changed
+PASS Actual submit label changed
+PASS Edited course record appears on its own page
+PASS Disabled block absent from public DOM
+PASS Video blocked after disabling section
+PASS New page created through editor
+PASS New page route and section are published
+PASS New page menu link is rendered
+PASS Hero media is outside slides
+PASS No horizontal overflow / tm 1640
+PASS Certificates absent / tm 1640
+PASS Header elements do not collide / tm 1640
+PASS No horizontal overflow /catalog tm 1640
+PASS Certificates absent /catalog tm 1640
+PASS Header elements do not collide /catalog tm 1640
+PASS No horizontal overflow /company tm 1640
+PASS Certificates absent /company tm 1640
+PASS Header elements do not collide /company tm 1640
+PASS No horizontal overflow /enterprise tm 1640
+PASS Certificates absent /enterprise tm 1640
+PASS Header elements do not collide /enterprise tm 1640
+PASS No horizontal overflow /tenders tm 1640
+PASS Certificates absent /tenders tm 1640
+PASS Header elements do not collide /tenders tm 1640
+PASS No horizontal overflow /construction tm 1640
+PASS Certificates absent /construction tm 1640
+PASS Header elements do not collide /construction tm 1640
+PASS No horizontal overflow /news tm 1640
+PASS Certificates absent /news tm 1640
+PASS Header elements do not collide /news tm 1640
+PASS No horizontal overflow /contacts tm 1640
+PASS Certificates absent /contacts tm 1640
+PASS Header elements do not collide /contacts tm 1640
+PASS No horizontal overflow / tm 1366
+PASS Certificates absent / tm 1366
+PASS Header elements do not collide / tm 1366
+PASS No horizontal overflow /catalog tm 1366
+PASS Certificates absent /catalog tm 1366
+PASS Header elements do not collide /catalog tm 1366
+PASS No horizontal overflow /company tm 1366
+PASS Certificates absent /company tm 1366
+PASS Header elements do not collide /company tm 1366
+PASS No horizontal overflow /enterprise tm 1366
+PASS Certificates absent /enterprise tm 1366
+PASS Header elements do not collide /enterprise tm 1366
+PASS No horizontal overflow /tenders tm 1366
+PASS Certificates absent /tenders tm 1366
+PASS Header elements do not collide /tenders tm 1366
+PASS No horizontal overflow /construction tm 1366
+PASS Certificates absent /construction tm 1366
+PASS Header elements do not collide /construction tm 1366
+PASS No horizontal overflow /news tm 1366
+PASS Certificates absent /news tm 1366
+PASS Header elements do not collide /news tm 1366
+PASS No horizontal overflow /contacts tm 1366
+PASS Certificates absent /contacts tm 1366
+PASS Header elements do not collide /contacts tm 1366
+PASS No horizontal overflow / tm 1024
+PASS Certificates absent / tm 1024
+PASS Header elements do not collide / tm 1024
+PASS No horizontal overflow /catalog tm 1024
+PASS Certificates absent /catalog tm 1024
+PASS Header elements do not collide /catalog tm 1024
+PASS No horizontal overflow /company tm 1024
+PASS Certificates absent /company tm 1024
+PASS Header elements do not collide /company tm 1024
+PASS No horizontal overflow /enterprise tm 1024
+PASS Certificates absent /enterprise tm 1024
+PASS Header elements do not collide /enterprise tm 1024
+PASS No horizontal overflow /tenders tm 1024
+PASS Certificates absent /tenders tm 1024
+PASS Header elements do not collide /tenders tm 1024
+PASS No horizontal overflow /construction tm 1024
+PASS Certificates absent /construction tm 1024
+PASS Header elements do not collide /construction tm 1024
+PASS No horizontal overflow /news tm 1024
+PASS Certificates absent /news tm 1024
+PASS Header elements do not collide /news tm 1024
+PASS No horizontal overflow /contacts tm 1024
+PASS Certificates absent /contacts tm 1024
+PASS Header elements do not collide /contacts tm 1024
+PASS No horizontal overflow / tm 768
+PASS Certificates absent / tm 768
+PASS Header elements do not collide / tm 768
+PASS No horizontal overflow /catalog tm 768
+PASS Certificates absent /catalog tm 768
+PASS Header elements do not collide /catalog tm 768
+PASS No horizontal overflow /company tm 768
+PASS Certificates absent /company tm 768
+PASS Header elements do not collide /company tm 768
+PASS No horizontal overflow /enterprise tm 768
+PASS Certificates absent /enterprise tm 768
+PASS Header elements do not collide /enterprise tm 768
+PASS No horizontal overflow /tenders tm 768
+PASS Certificates absent /tenders tm 768
+PASS Header elements do not collide /tenders tm 768
+PASS No horizontal overflow /construction tm 768
+PASS Certificates absent /construction tm 768
+PASS Header elements do not collide /construction tm 768
+PASS No horizontal overflow /news tm 768
+PASS Certificates absent /news tm 768
+PASS Header elements do not collide /news tm 768
+PASS No horizontal overflow /contacts tm 768
+PASS Certificates absent /contacts tm 768
+PASS Header elements do not collide /contacts tm 768
+PASS No horizontal overflow / tm 390
+PASS Certificates absent / tm 390
+PASS Header elements do not collide / tm 390
+PASS No horizontal overflow /catalog tm 390
+PASS Certificates absent /catalog tm 390
+PASS Header elements do not collide /catalog tm 390
+PASS No horizontal overflow /company tm 390
+PASS Certificates absent /company tm 390
+PASS Header elements do not collide /company tm 390
+PASS No horizontal overflow /enterprise tm 390
+PASS Certificates absent /enterprise tm 390
+PASS Header elements do not collide /enterprise tm 390
+PASS No horizontal overflow /tenders tm 390
+PASS Certificates absent /tenders tm 390
+PASS Header elements do not collide /tenders tm 390
+PASS No horizontal overflow /construction tm 390
+PASS Certificates absent /construction tm 390
+PASS Header elements do not collide /construction tm 390
+PASS No horizontal overflow /news tm 390
+PASS Certificates absent /news tm 390
+PASS Header elements do not collide /news tm 390
+PASS No horizontal overflow /contacts tm 390
+PASS Certificates absent /contacts tm 390
+PASS Header elements do not collide /contacts tm 390
+PASS No horizontal overflow / tm 320
+PASS Certificates absent / tm 320
+PASS Header elements do not collide / tm 320
+PASS No horizontal overflow /catalog tm 320
+PASS Certificates absent /catalog tm 320
+PASS Header elements do not collide /catalog tm 320
+PASS No horizontal overflow /company tm 320
+PASS Certificates absent /company tm 320
+PASS Header elements do not collide /company tm 320
+PASS No horizontal overflow /enterprise tm 320
+PASS Certificates absent /enterprise tm 320
+PASS Header elements do not collide /enterprise tm 320
+PASS No horizontal overflow /tenders tm 320
+PASS Certificates absent /tenders tm 320
+PASS Header elements do not collide /tenders tm 320
+PASS No horizontal overflow /construction tm 320
+PASS Certificates absent /construction tm 320
+PASS Header elements do not collide /construction tm 320
+PASS No horizontal overflow /news tm 320
+PASS Certificates absent /news tm 320
+PASS Header elements do not collide /news tm 320
+PASS No horizontal overflow /contacts tm 320
+PASS Certificates absent /contacts tm 320
+PASS Header elements do not collide /contacts tm 320
+PASS No horizontal overflow / ru 1640
+PASS Certificates absent / ru 1640
+PASS Header elements do not collide / ru 1640
+PASS No horizontal overflow /catalog ru 1640
+PASS Certificates absent /catalog ru 1640
+PASS Header elements do not collide /catalog ru 1640
+PASS No horizontal overflow /company ru 1640
+PASS Certificates absent /company ru 1640
+PASS Header elements do not collide /company ru 1640
+PASS No horizontal overflow /enterprise ru 1640
+PASS Certificates absent /enterprise ru 1640
+PASS Header elements do not collide /enterprise ru 1640
+PASS No horizontal overflow /tenders ru 1640
+PASS Certificates absent /tenders ru 1640
+PASS Header elements do not collide /tenders ru 1640
+PASS No horizontal overflow /construction ru 1640
+PASS Certificates absent /construction ru 1640
+PASS Header elements do not collide /construction ru 1640
+PASS No horizontal overflow /news ru 1640
+PASS Certificates absent /news ru 1640
+PASS Header elements do not collide /news ru 1640
+PASS No horizontal overflow /contacts ru 1640
+PASS Certificates absent /contacts ru 1640
+PASS Header elements do not collide /contacts ru 1640
+PASS No horizontal overflow / ru 1366
+PASS Certificates absent / ru 1366
+PASS Header elements do not collide / ru 1366
+PASS No horizontal overflow /catalog ru 1366
+PASS Certificates absent /catalog ru 1366
+PASS Header elements do not collide /catalog ru 1366
+PASS No horizontal overflow /company ru 1366
+PASS Certificates absent /company ru 1366
+PASS Header elements do not collide /company ru 1366
+PASS No horizontal overflow /enterprise ru 1366
+PASS Certificates absent /enterprise ru 1366
+PASS Header elements do not collide /enterprise ru 1366
+PASS No horizontal overflow /tenders ru 1366
+PASS Certificates absent /tenders ru 1366
+PASS Header elements do not collide /tenders ru 1366
+PASS No horizontal overflow /construction ru 1366
+PASS Certificates absent /construction ru 1366
+PASS Header elements do not collide /construction ru 1366
+PASS No horizontal overflow /news ru 1366
+PASS Certificates absent /news ru 1366
+PASS Header elements do not collide /news ru 1366
+PASS No horizontal overflow /contacts ru 1366
+PASS Certificates absent /contacts ru 1366
+PASS Header elements do not collide /contacts ru 1366
+PASS No horizontal overflow / ru 1024
+PASS Certificates absent / ru 1024
+PASS Header elements do not collide / ru 1024
+PASS No horizontal overflow /catalog ru 1024
+PASS Certificates absent /catalog ru 1024
+PASS Header elements do not collide /catalog ru 1024
+PASS No horizontal overflow /company ru 1024
+PASS Certificates absent /company ru 1024
+PASS Header elements do not collide /company ru 1024
+PASS No horizontal overflow /enterprise ru 1024
+PASS Certificates absent /enterprise ru 1024
+PASS Header elements do not collide /enterprise ru 1024
+PASS No horizontal overflow /tenders ru 1024
+PASS Certificates absent /tenders ru 1024
+PASS Header elements do not collide /tenders ru 1024
+PASS No horizontal overflow /construction ru 1024
+PASS Certificates absent /construction ru 1024
+PASS Header elements do not collide /construction ru 1024
+PASS No horizontal overflow /news ru 1024
+PASS Certificates absent /news ru 1024
+PASS Header elements do not collide /news ru 1024
+PASS No horizontal overflow /contacts ru 1024
+PASS Certificates absent /contacts ru 1024
+PASS Header elements do not collide /contacts ru 1024
+PASS No horizontal overflow / ru 768
+PASS Certificates absent / ru 768
+PASS Header elements do not collide / ru 768
+PASS No horizontal overflow /catalog ru 768
+PASS Certificates absent /catalog ru 768
+PASS Header elements do not collide /catalog ru 768
+PASS No horizontal overflow /company ru 768
+PASS Certificates absent /company ru 768
+PASS Header elements do not collide /company ru 768
+PASS No horizontal overflow /enterprise ru 768
+PASS Certificates absent /enterprise ru 768
+PASS Header elements do not collide /enterprise ru 768
+PASS No horizontal overflow /tenders ru 768
+PASS Certificates absent /tenders ru 768
+PASS Header elements do not collide /tenders ru 768
+PASS No horizontal overflow /construction ru 768
+PASS Certificates absent /construction ru 768
+PASS Header elements do not collide /construction ru 768
+PASS No horizontal overflow /news ru 768
+PASS Certificates absent /news ru 768
+PASS Header elements do not collide /news ru 768
+PASS No horizontal overflow /contacts ru 768
+PASS Certificates absent /contacts ru 768
+PASS Header elements do not collide /contacts ru 768
+PASS No horizontal overflow / ru 390
+PASS Certificates absent / ru 390
+PASS Header elements do not collide / ru 390
+PASS No horizontal overflow /catalog ru 390
+PASS Certificates absent /catalog ru 390
+PASS Header elements do not collide /catalog ru 390
+PASS No horizontal overflow /company ru 390
+PASS Certificates absent /company ru 390
+PASS Header elements do not collide /company ru 390
+PASS No horizontal overflow /enterprise ru 390
+PASS Certificates absent /enterprise ru 390
+PASS Header elements do not collide /enterprise ru 390
+PASS No horizontal overflow /tenders ru 390
+PASS Certificates absent /tenders ru 390
+PASS Header elements do not collide /tenders ru 390
+PASS No horizontal overflow /construction ru 390
+PASS Certificates absent /construction ru 390
+PASS Header elements do not collide /construction ru 390
+PASS No horizontal overflow /news ru 390
+PASS Certificates absent /news ru 390
+PASS Header elements do not collide /news ru 390
+PASS No horizontal overflow /contacts ru 390
+PASS Certificates absent /contacts ru 390
+PASS Header elements do not collide /contacts ru 390
+PASS No horizontal overflow / ru 320
+PASS Certificates absent / ru 320
+PASS Header elements do not collide / ru 320
+PASS No horizontal overflow /catalog ru 320
+PASS Certificates absent /catalog ru 320
+PASS Header elements do not collide /catalog ru 320
+PASS No horizontal overflow /company ru 320
+PASS Certificates absent /company ru 320
+PASS Header elements do not collide /company ru 320
+PASS No horizontal overflow /enterprise ru 320
+PASS Certificates absent /enterprise ru 320
+PASS Header elements do not collide /enterprise ru 320
+PASS No horizontal overflow /tenders ru 320
+PASS Certificates absent /tenders ru 320
+PASS Header elements do not collide /tenders ru 320
+PASS No horizontal overflow /construction ru 320
+PASS Certificates absent /construction ru 320
+PASS Header elements do not collide /construction ru 320
+PASS No horizontal overflow /news ru 320
+PASS Certificates absent /news ru 320
+PASS Header elements do not collide /news ru 320
+PASS No horizontal overflow /contacts ru 320
+PASS Certificates absent /contacts ru 320
+PASS Header elements do not collide /contacts ru 320
+PASS No horizontal overflow / en 1640
+PASS Certificates absent / en 1640
+PASS Header elements do not collide / en 1640
+PASS No horizontal overflow /catalog en 1640
+PASS Certificates absent /catalog en 1640
+PASS Header elements do not collide /catalog en 1640
+PASS No horizontal overflow /company en 1640
+PASS Certificates absent /company en 1640
+PASS Header elements do not collide /company en 1640
+PASS No horizontal overflow /enterprise en 1640
+PASS Certificates absent /enterprise en 1640
+PASS Header elements do not collide /enterprise en 1640
+PASS No horizontal overflow /tenders en 1640
+PASS Certificates absent /tenders en 1640
+PASS Header elements do not collide /tenders en 1640
+PASS No horizontal overflow /construction en 1640
+PASS Certificates absent /construction en 1640
+PASS Header elements do not collide /construction en 1640
+PASS No horizontal overflow /news en 1640
+PASS Certificates absent /news en 1640
+PASS Header elements do not collide /news en 1640
+PASS No horizontal overflow /contacts en 1640
+PASS Certificates absent /contacts en 1640
+PASS Header elements do not collide /contacts en 1640
+PASS No horizontal overflow / en 1366
+PASS Certificates absent / en 1366
+PASS Header elements do not collide / en 1366
+PASS No horizontal overflow /catalog en 1366
+PASS Certificates absent /catalog en 1366
+PASS Header elements do not collide /catalog en 1366
+PASS No horizontal overflow /company en 1366
+PASS Certificates absent /company en 1366
+PASS Header elements do not collide /company en 1366
+PASS No horizontal overflow /enterprise en 1366
+PASS Certificates absent /enterprise en 1366
+PASS Header elements do not collide /enterprise en 1366
+PASS No horizontal overflow /tenders en 1366
+PASS Certificates absent /tenders en 1366
+PASS Header elements do not collide /tenders en 1366
+PASS No horizontal overflow /construction en 1366
+PASS Certificates absent /construction en 1366
+PASS Header elements do not collide /construction en 1366
+PASS No horizontal overflow /news en 1366
+PASS Certificates absent /news en 1366
+PASS Header elements do not collide /news en 1366
+PASS No horizontal overflow /contacts en 1366
+PASS Certificates absent /contacts en 1366
+PASS Header elements do not collide /contacts en 1366
+PASS No horizontal overflow / en 1024
+PASS Certificates absent / en 1024
+PASS Header elements do not collide / en 1024
+PASS No horizontal overflow /catalog en 1024
+PASS Certificates absent /catalog en 1024
+PASS Header elements do not collide /catalog en 1024
+PASS No horizontal overflow /company en 1024
+PASS Certificates absent /company en 1024
+PASS Header elements do not collide /company en 1024
+PASS No horizontal overflow /enterprise en 1024
+PASS Certificates absent /enterprise en 1024
+PASS Header elements do not collide /enterprise en 1024
+PASS No horizontal overflow /tenders en 1024
+PASS Certificates absent /tenders en 1024
+PASS Header elements do not collide /tenders en 1024
+PASS No horizontal overflow /construction en 1024
+PASS Certificates absent /construction en 1024
+PASS Header elements do not collide /construction en 1024
+PASS No horizontal overflow /news en 1024
+PASS Certificates absent /news en 1024
+PASS Header elements do not collide /news en 1024
+PASS No horizontal overflow /contacts en 1024
+PASS Certificates absent /contacts en 1024
+PASS Header elements do not collide /contacts en 1024
+PASS No horizontal overflow / en 768
+PASS Certificates absent / en 768
+PASS Header elements do not collide / en 768
+PASS No horizontal overflow /catalog en 768
+PASS Certificates absent /catalog en 768
+PASS Header elements do not collide /catalog en 768
+PASS No horizontal overflow /company en 768
+PASS Certificates absent /company en 768
+PASS Header elements do not collide /company en 768
+PASS No horizontal overflow /enterprise en 768
+PASS Certificates absent /enterprise en 768
+PASS Header elements do not collide /enterprise en 768
+PASS No horizontal overflow /tenders en 768
+PASS Certificates absent /tenders en 768
+PASS Header elements do not collide /tenders en 768
+PASS No horizontal overflow /construction en 768
+PASS Certificates absent /construction en 768
+PASS Header elements do not collide /construction en 768
+PASS No horizontal overflow /news en 768
+PASS Certificates absent /news en 768
+PASS Header elements do not collide /news en 768
+PASS No horizontal overflow /contacts en 768
+PASS Certificates absent /contacts en 768
+PASS Header elements do not collide /contacts en 768
+PASS No horizontal overflow / en 390
+PASS Certificates absent / en 390
+PASS Header elements do not collide / en 390
+PASS No horizontal overflow /catalog en 390
+PASS Certificates absent /catalog en 390
+PASS Header elements do not collide /catalog en 390
+PASS No horizontal overflow /company en 390
+PASS Certificates absent /company en 390
+PASS Header elements do not collide /company en 390
+PASS No horizontal overflow /enterprise en 390
+PASS Certificates absent /enterprise en 390
+PASS Header elements do not collide /enterprise en 390
+PASS No horizontal overflow /tenders en 390
+PASS Certificates absent /tenders en 390
+PASS Header elements do not collide /tenders en 390
+PASS No horizontal overflow /construction en 390
+PASS Certificates absent /construction en 390
+PASS Header elements do not collide /construction en 390
+PASS No horizontal overflow /news en 390
+PASS Certificates absent /news en 390
+PASS Header elements do not collide /news en 390
+PASS No horizontal overflow /contacts en 390
+PASS Certificates absent /contacts en 390
+PASS Header elements do not collide /contacts en 390
+PASS No horizontal overflow / en 320
+PASS Certificates absent / en 320
+PASS Header elements do not collide / en 320
+PASS No horizontal overflow /catalog en 320
+PASS Certificates absent /catalog en 320
+PASS Header elements do not collide /catalog en 320
+PASS No horizontal overflow /company en 320
+PASS Certificates absent /company en 320
+PASS Header elements do not collide /company en 320
+PASS No horizontal overflow /enterprise en 320
+PASS Certificates absent /enterprise en 320
+PASS Header elements do not collide /enterprise en 320
+PASS No horizontal overflow /tenders en 320
+PASS Certificates absent /tenders en 320
+PASS Header elements do not collide /tenders en 320
+PASS No horizontal overflow /construction en 320
+PASS Certificates absent /construction en 320
+PASS Header elements do not collide /construction en 320
+PASS No horizontal overflow /news en 320
+PASS Certificates absent /news en 320
+PASS Header elements do not collide /news en 320
+PASS No horizontal overflow /contacts en 320
+PASS Certificates absent /contacts en 320
+PASS Header elements do not collide /contacts en 320
+PASS No application JavaScript exceptions
+v70 UI PASS: 500 checks.

@@ -1,0 +1,84 @@
+
+> kamiran-training-center-v68-studio@68.0.0 verify
+> npm run check && npm run smoke && npm run asset:audit && npm run verify:accounts && npm run verify:enterprise && npm run verify:studio
+
+
+> kamiran-training-center-v68-studio@68.0.0 check
+> node --check server.js && node --check src/access-control.js && node --check public/js/app.js && node --check public/js/admin.js && node --check scripts/smoke-test.js && node --check scripts/asset-audit.js && node --check scripts/accounts-test.js && node --check src/enterprise.js && node --check src/enterprise-api.js && node --check scripts/enterprise-test.js && node --check src/studio.js && node --check src/studio-api.js && node --check public/js/cms-layout.js && node --check scripts/studio-test.js && node --check scripts/test-fixture.js
+
+
+> kamiran-training-center-v68-studio@68.0.0 smoke
+> node scripts/smoke-test.js
+
+Smoke OK
+/:200 | /catalog:200 | /courses/c01:200 | /enterprise:200 | /tenders:200 | /construction:200 | /certificates:200 | /company:200 | /news:200 | /contacts:200 | /login:200 | /register:200 | /dashboard:200 | /health:200 | /api/cms:200 | /api/auth/status:200 | /tests:302 | /tests/t01:302 | /admin:302 | /materials:302 | /online:404 | /online/demo:404 | /videos:404 | /videos/demo:404 | /teaching:404 | /teaching/demo:404 | /api/online/status:404 | /api/admin/online-tests/restore:404
+CMS: courses=18, materials=0, publicTests=0, privateTests=122, news=6, default=tm, hero=5
+
+> kamiran-training-center-v68-studio@68.0.0 asset:audit
+> node scripts/asset-audit.js
+
+KÄMIRAN v68 — retained photo/CMS asset audit
+  OK  43 external Adobe Stock photographs are locally stored and documented
+  OK  43 external files have 43 unique SHA-256 hashes
+  OK  src/default-cms.json: preserved 18 programmes / 240 materials / 122 tests / 6 news and TM default
+  OK  src/default-cms.json: five unique real-photo hero slides, 10-second interval
+  OK  src/default-cms.json: page heroes, Why cards and Resources use real external photographs
+  OK  src/default-cms.json: all 18 programmes have unique thematic real-photo covers
+  OK  src/default-cms.json: 240 materials mapped to 18 semantic photographic families
+  OK  src/default-cms.json: 122 tests have thematic photographic covers
+  OK  src/default-cms.json: six news cards have six unique related photographs
+  OK  src/default-cms.json: supplied KÄMIRAN certificate reference is registered with demo number 0000000
+  OK  src/default-cms.json: retired routes remain disabled and media library includes external photos
+  OK  runtime/cms.json: editable runtime checked (18 courses, 240 materials, 122 tests, 37 local images); not overwritten
+  OK  Tender hero, three process cards and industry block use documented existing photographs
+  OK  app.js contains slider, real-photo tests, certificate mockup and expanded company page
+  OK  CSS contains preserved certificate/photo cards and v65 responsive slider layouts
+  OK  1C queue preserved, SHA-256 092c9e04729c19b8373874087a32424f9e3a13ea19dd05e34eb8036c3a49fd75
+Asset audit PASS: 16 checks, 0 warnings
+
+> kamiran-training-center-v68-studio@68.0.0 verify:accounts
+> node scripts/accounts-test.js
+
+v66: local owner account created. Sign in through /login; change the initial password before production.
+Accounts/RBAC integration: PASS (134 assertions). Original runtime untouched.
+
+> kamiran-training-center-v68-studio@68.0.0 verify:enterprise
+> node scripts/enterprise-test.js
+
+Enterprise/CMS/materials integration PASS: 85 assertions. Temporary runtime only.
+
+> kamiran-training-center-v68-studio@68.0.0 verify:studio
+> node scripts/studio-test.js
+
+Studio v68 integration PASS: 56 assertions. Real HTTP, temporary runtime.
+
+> kamiran-training-center-v68-studio@68.0.0 verify:visual
+> python scripts/studio-browser-test.py
+
+PASS Administrator lands in the visible builder
+PASS Saved preview renders real tender content
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: write EPIPE
+    at afterWriteDispatched (node:internal/stream_base_commons:159:15)
+    at writeGeneric (node:internal/stream_base_commons:150:3)
+    at Socket._writeGeneric (node:net:966:11)
+    at Socket._write (node:net:978:8)
+    at writeOrBuffer (node:internal/streams/writable:570:12)
+    at _write (node:internal/streams/writable:499:10)
+    at Writable.write (node:internal/streams/writable:508:10)
+    at PipeTransport.send (/opt/pyvenv/lib/python3.13/site-packages/playwright/driver/package/lib/server/utils/pipeTransport.js:52:21)
+    at dispatcherConnection.onmessage (/opt/pyvenv/lib/python3.13/site-packages/playwright/driver/package/lib/cli/driver.js:60:59)
+    at DispatcherConnection.sendEvent (/opt/pyvenv/lib/python3.13/site-packages/playwright/driver/package/lib/server/dispatchers/dispatcher.js:180:10)
+Emitted 'error' event on Socket instance at:
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  errno: -32,
+  code: 'EPIPE',
+  syscall: 'write'
+}
+
+Node.js v24.11.1

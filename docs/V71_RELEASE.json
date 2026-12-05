@@ -1,0 +1,17 @@
+{
+  "softwareVersion": "71.0.0",
+  "base": "KAMIRAN_v70_site.zip",
+  "dataSchemaVersion": 70,
+  "npmVerifyExitCode": 0,
+  "npmVerifyVisualExitCode": 0,
+  "serverAssertions": 402,
+  "originAndSourceAssertions": 12,
+  "browserAssertions": 102,
+  "browserJavaScriptExceptions": [],
+  "limitations": [
+    "Chromium document loading via test transport; native top-level and iframe navigation not certified",
+    "No physical phone or Safari test",
+    "Live Google OAuth and production 1C not exercised"
+  ],
+  "publicContentPreserved": true
+}

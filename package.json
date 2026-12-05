@@ -1,0 +1,37 @@
+{
+  "name": "kamiran-v71-visual-builder",
+  "version": "71.0.0",
+  "description": "KÄMIRAN visual site builder: direct on-canvas edits, live properties, uploads and revision-controlled publishing.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js && node --check src/access-control.js && node --check public/js/app.js && node --check public/js/admin.js && node --check scripts/smoke-test.js && node --check scripts/asset-audit.js && node --check scripts/accounts-test.js && node --check src/enterprise.js && node --check src/enterprise-api.js && node --check scripts/enterprise-test.js && node --check src/studio.js && node --check src/studio-api.js && node --check public/js/cms-layout.js && node --check scripts/studio-test.js && node --check scripts/test-fixture.js && node --check src/editor.js && node --check public/js/editor-schema.js && node --check scripts/editor-test.js && node --check public/js/visual-builder.js && node --check public/js/visual-canvas.js && node --check scripts/visual-bridge-test.js",
+    "asset:audit": "node scripts/asset-audit.js",
+    "smoke": "node scripts/smoke-test.js",
+    "verify": "npm run check && npm run smoke && npm run asset:audit && npm run verify:accounts && npm run verify:enterprise && npm run verify:studio && npm run verify:editor && npm run verify:canvas",
+    "migrate:v62": "node scripts/migrate-v62-polish.js",
+    "visual:audit": "python scripts/visual-builder-browser-test.py",
+    "verify:visual": "python scripts/visual-builder-browser-test.py",
+    "migrate:v64": "node scripts/migrate-v64-external-photos.js",
+    "verify:functional": "node scripts/accounts-test.js",
+    "verify:accounts": "node scripts/accounts-test.js",
+    "verify:enterprise": "node scripts/enterprise-test.js",
+    "verify:studio": "node scripts/studio-test.js",
+    "verify:editor": "node scripts/editor-test.js",
+    "verify:canvas": "node scripts/visual-bridge-test.js"
+  },
+  "keywords": [
+    "kamiran",
+    "training",
+    "industrial-safety",
+    "hse",
+    "cms",
+    "nodejs",
+    "1c"
+  ],
+  "author": "KÄMIRAN",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "path": "/img/external/v64/blueprint.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=453589180",
+    "author": "Pcess609",
+    "usage": "/tenders — карточка «Анализ запроса»",
+    "origin": "Already locally stored in v67; reassigned in v68, no new download",
+    "sha256": "4e13cfc9565ee2125802a42d784d3a1370a9d8db02c4968930218ac94a82b871"
+  },
+  {
+    "path": "/img/external/v64/teamwork-factory.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=413410291",
+    "author": "InfiniteFlow",
+    "usage": "/tenders — карточка «Подбор поставщиков»",
+    "origin": "Already locally stored in v67; reassigned in v68, no new download",
+    "sha256": "f5666a1bb926b3f17c9344a035f804c19cef87a7db4e0a61a93e9ced8aa0bf41"
+  },
+  {
+    "path": "/img/external/v64/official-stamp.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=572573876",
+    "author": "KHUNKORN",
+    "usage": "/tenders — карточка «Подготовка предложения»",
+    "origin": "Already locally stored in v67; reassigned in v68, no new download",
+    "sha256": "7a905b1adf2ee19d1b09aa50641d7f5f10f2f007803b3bf2104fa93488a8a526"
+  },
+  {
+    "path": "/img/external/v64/refinery-plant.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=refinery+plant",
+    "author": "JT Jeeraphun",
+    "usage": "/tenders — блок «Отраслевой охват»",
+    "origin": "Already locally stored in v67; reassigned in v68, no new download",
+    "sha256": "f231ce3fe3ee274c5188830b3457a6e058feb882d88101cc7f4028ae14f3eef1"
+  },
+  {
+    "path": "/img/external/v64/cargo-ship-port.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=398914863",
+    "author": "Yellow Boat",
+    "usage": "/tenders — главный фотобаннер",
+    "origin": "Already locally stored in v67; reassigned in v68, no new download",
+    "sha256": "34ea5a1e48187477fbda7eb2900a184d6bca9471b7ed26b57c3216c553332ec2"
+  }
+]

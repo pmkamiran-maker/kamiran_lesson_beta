@@ -1,0 +1,22 @@
+{
+  "source": "v66 archive attached in conversation",
+  "releaseVersion": "67.0.0",
+  "checkedUnchangedPublicFiles": 589,
+  "changedPublicFiles": [],
+  "queueUnchanged": true,
+  "queueSha256": "092c9e04729c19b8373874087a32424f9e3a13ea19dd05e34eb8036c3a49fd75",
+  "counts": {
+    "courses": 18,
+    "materials": 240,
+    "tests": 122,
+    "news": 6,
+    "users": 1
+  },
+  "userIdsPreserved": true,
+  "testUsersInRelease": [],
+  "totalUnchangedPublicFiles": 696,
+  "publicFilesChanged": [
+    "public/js/admin.js",
+    "public/js/app.js"
+  ]
+}

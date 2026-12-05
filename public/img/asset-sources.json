@@ -1,0 +1,951 @@
+[
+  {
+    "path": "/img/icons/book.svg",
+    "sourceUrl": "original://kamiran-v61-design-system/book.svg",
+    "author": "KÄMIRAN v61 visual system",
+    "license": "Original project asset",
+    "usage": "Interface and category icon"
+  },
+  {
+    "path": "/img/icons/building.svg",
+    "sourceUrl": "original://kamiran-v61-design-system/building.svg",
+    "author": "KÄMIRAN v61 visual system",
+    "license": "Original project asset",
+    "usage": "Interface and category icon"
+  },
+  {
+    "path": "/img/icons/certificates.svg",
+    "sourceUrl": "original://kamiran-v61-design-system/certificates.svg",
+    "author": "KÄMIRAN v61 visual system",
+    "license": "Original project asset",
+    "usage": "Interface and category icon"
+  },
+  {
+    "path": "/img/icons/clock.svg",
+    "sourceUrl": "original://kamiran-v61-design-system/clock.svg",
+    "author": "KÄMIRAN v61 visual system",
+    "license": "Original project asset",
+    "usage": "Interface and category icon"
+  },
+  {
+    "path": "/img/icons/document.svg",
+    "sourceUrl": "original://kamiran-v61-design-system/document.svg",
+    "author": "KÄMIRAN v61 visual system",
+    "license": "Original project asset",
+    "usage": "Interface and category icon"
+  },
+  {
+    "path": "/img/icons/energy-construction.svg",
+    "sourceUrl": "original://kamiran-v61-design-system/energy-construction.svg",
+    "author": "KÄMIRAN v61 visual system",
+    "license": "Original project asset",
+    "usage": "Interface and category icon"
+  },
+  {
+    "path": "/img/icons/general-safety.svg",
+    "sourceUrl": "original://kamiran-v61-design-system/general-safety.svg",
+    "author": "KÄMIRAN v61 visual system",
+    "license": "Original project asset",
+    "usage": "Interface and category icon"
+  },
+  {
+    "path": "/img/icons/language.svg",
+    "sourceUrl": "original://kamiran-v61-design-system/language.svg",
+    "author": "KÄMIRAN v61 visual system",
+    "license": "Original project asset",
+    "usage": "Interface and category icon"
+  },
+  {
+    "path": "/img/icons/materials.svg",
+    "sourceUrl": "original://kamiran-v61-design-system/materials.svg",
+    "author": "KÄMIRAN v61 visual system",
+    "license": "Original project asset",
+    "usage": "Interface and category icon"
+  },
+  {
+    "path": "/img/icons/mining.svg",
+    "sourceUrl": "original://kamiran-v61-design-system/mining.svg",
+    "author": "KÄMIRAN v61 visual system",
+    "license": "Original project asset",
+    "usage": "Interface and category icon"
+  },
+  {
+    "path": "/img/icons/oil-gas.svg",
+    "sourceUrl": "original://kamiran-v61-design-system/oil-gas.svg",
+    "author": "KÄMIRAN v61 visual system",
+    "license": "Original project asset",
+    "usage": "Interface and category icon"
+  },
+  {
+    "path": "/img/icons/people.svg",
+    "sourceUrl": "original://kamiran-v61-design-system/people.svg",
+    "author": "KÄMIRAN v61 visual system",
+    "license": "Original project asset",
+    "usage": "Interface and category icon"
+  },
+  {
+    "path": "/img/icons/request.svg",
+    "sourceUrl": "original://kamiran-v61-design-system/request.svg",
+    "author": "KÄMIRAN v61 visual system",
+    "license": "Original project asset",
+    "usage": "Interface and category icon"
+  },
+  {
+    "path": "/img/icons/shield.svg",
+    "sourceUrl": "original://kamiran-v61-design-system/shield.svg",
+    "author": "KÄMIRAN v61 visual system",
+    "license": "Original project asset",
+    "usage": "Interface and category icon"
+  },
+  {
+    "path": "/img/icons/tests.svg",
+    "sourceUrl": "original://kamiran-v61-design-system/tests.svg",
+    "author": "KÄMIRAN v61 visual system",
+    "license": "Original project asset",
+    "usage": "Interface and category icon"
+  },
+  {
+    "path": "/img/icons/transport.svg",
+    "sourceUrl": "original://kamiran-v61-design-system/transport.svg",
+    "author": "KÄMIRAN v61 visual system",
+    "license": "Original project asset",
+    "usage": "Interface and category icon"
+  },
+  {
+    "path": "/img/external/v64/blueprint.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=453589180",
+    "source": "Adobe Stock Free Collection",
+    "author": "Pcess609",
+    "credit": "Pcess609 - stock.adobe.com",
+    "adobeAssetId": "453589180",
+    "license": "Adobe Stock Standard License — Free Collection",
+    "licenseUrl": "https://stock.adobe.com/license-terms",
+    "usage": "KÄMIRAN Training Center v64 external photographic visual",
+    "description": "architect drawing on a blueprint on architectural project at the construction site at office desk in the office.Architectural and engineering concept.",
+    "alt": {
+      "tm": "Inženerçilik çyzgylary we taslama resminamalary",
+      "ru": "Инженерные чертежи и проектная документация",
+      "en": "Engineering drawings and project documentation"
+    },
+    "external": true,
+    "generated": false,
+    "usageV68": "/tenders — карточка «Анализ запроса»"
+  },
+  {
+    "path": "/img/external/v64/teamwork-factory.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=413410291",
+    "source": "Adobe Stock Free Collection",
+    "author": "InfiniteFlow",
+    "credit": "InfiniteFlow - stock.adobe.com",
+    "adobeAssetId": "413410291",
+    "license": "Adobe Stock Standard License — Free Collection",
+    "licenseUrl": "https://stock.adobe.com/license-terms",
+    "usage": "KÄMIRAN Training Center v64 external photographic visual",
+    "description": "Skillful worker stand together showing teamwork in the factory . Industrial people and manufacturing labor concept .",
+    "alt": {
+      "tm": "Önümçilik kärhanasynda bile işleýän hünärmenler",
+      "ru": "Специалисты, работающие вместе на производстве",
+      "en": "Specialists working together at an industrial facility"
+    },
+    "external": true,
+    "generated": false,
+    "usageV68": "/tenders — карточка «Подбор поставщиков»"
+  },
+  {
+    "path": "/img/external/v64/tanker-road.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=203093317",
+    "source": "Adobe Stock Free Collection",
+    "author": "Adobe Stock contributor",
+    "credit": "Adobe Stock",
+    "adobeAssetId": "203093317",
+    "license": "Adobe Stock Standard License — Free Collection",
+    "licenseUrl": "https://stock.adobe.com/license-terms",
+    "usage": "KÄMIRAN Training Center v64 external photographic visual",
+    "description": "tanker road",
+    "alt": {
+      "tm": "Ýolda howply ýük daşaýan awtosisterna",
+      "ru": "Автоцистерна для перевозки опасных грузов на дороге",
+      "en": "Road tanker transporting dangerous goods"
+    },
+    "external": true,
+    "generated": false
+  },
+  {
+    "path": "/img/external/v64/conference-audience.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=321861076",
+    "source": "Adobe Stock Free Collection",
+    "author": "Anton Gvozdikov",
+    "credit": "Anton Gvozdikov - stock.adobe.com",
+    "adobeAssetId": "321861076",
+    "license": "Adobe Stock Standard License — Free Collection",
+    "licenseUrl": "https://stock.adobe.com/license-terms",
+    "usage": "KÄMIRAN Training Center v64 external photographic visual",
+    "description": "Audience listens lecturer at workshop in conference hall, rear view",
+    "alt": {
+      "tm": "Korporatiw okuwda lektory diňleýän topar",
+      "ru": "Группа слушателей на корпоративном обучении",
+      "en": "Learners attending corporate training"
+    },
+    "external": true,
+    "generated": false
+  },
+  {
+    "path": "/img/external/v64/refinery-dusk.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=345976071",
+    "source": "Adobe Stock Free Collection",
+    "author": "Sunday Stock",
+    "credit": "Sunday Stock - stock.adobe.com",
+    "adobeAssetId": "345976071",
+    "license": "Adobe Stock Standard License — Free Collection",
+    "licenseUrl": "https://stock.adobe.com/license-terms",
+    "usage": "KÄMIRAN Training Center v64 external photographic visual",
+    "description": "Aerial view Refinery and oil storage tanks at dusk and night. Petrochemical and energy oil industries.",
+    "alt": {
+      "tm": "Agşamky nebit gaýtadan işleýän önümçilik toplumy",
+      "ru": "Нефтеперерабатывающий промышленный комплекс вечером",
+      "en": "Oil refinery industrial complex at dusk"
+    },
+    "external": true,
+    "generated": false
+  },
+  {
+    "path": "/img/external/v64/official-stamp.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=572573876",
+    "source": "Adobe Stock Free Collection",
+    "author": "KHUNKORN",
+    "credit": "khunkornStudio - stock.adobe.com",
+    "adobeAssetId": "572573876",
+    "license": "Adobe Stock Standard License — Free Collection",
+    "licenseUrl": "https://stock.adobe.com/license-terms",
+    "usage": "KÄMIRAN Training Center v64 external photographic visual",
+    "description": "Contract law or paper work business and finance document rubber stamp. For official and legal contracts and agreements, financial statements, investment contracts, real estate documents.",
+    "alt": {
+      "tm": "Resmi resminama we tassyklama möhüri",
+      "ru": "Официальный документ и штамп подтверждения",
+      "en": "Official document and approval stamp"
+    },
+    "external": true,
+    "generated": false,
+    "usageV68": "/tenders — карточка «Подготовка предложения»"
+  },
+  {
+    "path": "/img/external/v64/refinery-sunset.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=365526368",
+    "source": "Adobe Stock Free Collection",
+    "author": "MAGNIFIER",
+    "credit": "MAGNIFIER - stock.adobe.com",
+    "adobeAssetId": "365526368",
+    "license": "Adobe Stock Standard License — Free Collection",
+    "licenseUrl": "https://stock.adobe.com/license-terms",
+    "usage": "KÄMIRAN Training Center v64 external photographic visual",
+    "description": "Aerial view Oil refinery.Industrial view at oil refinery plant form industry zone with sunrise and cloudy sky.Oil refinery and Petrochemical plant at dusk Thailand. Oil refinery background.",
+    "alt": {
+      "tm": "Gün ýaşanda nebit-gaz önümçilik desgasy",
+      "ru": "Нефтегазовый промышленный объект на закате",
+      "en": "Oil and gas industrial facility at sunset"
+    },
+    "external": true,
+    "generated": false
+  },
+  {
+    "path": "/img/external/v64/business-meeting.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=320684417",
+    "source": "Adobe Stock Free Collection",
+    "author": "visoot",
+    "credit": "visoot - stock.adobe.com",
+    "adobeAssetId": "320684417",
+    "license": "Adobe Stock Standard License — Free Collection",
+    "licenseUrl": "https://stock.adobe.com/license-terms",
+    "usage": "KÄMIRAN Training Center v64 external photographic visual",
+    "description": "Business people meeting in conference room,Business and Entrepreneurship event.",
+    "alt": {
+      "tm": "Korporatiw maslahat we okuw boýunça duşuşyk",
+      "ru": "Корпоративная встреча по организации обучения",
+      "en": "Corporate meeting about training arrangements"
+    },
+    "external": true,
+    "generated": false
+  },
+  {
+    "path": "/img/external/v64/safety-inspection.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=1228955275",
+    "source": "Adobe Stock Free Collection",
+    "author": "Hip.hub",
+    "credit": "Hip.hub - stock.adobe.com",
+    "adobeAssetId": "1228955275",
+    "license": "Adobe Stock Standard License — Free Collection",
+    "licenseUrl": "https://stock.adobe.com/license-terms",
+    "usage": "KÄMIRAN Training Center v64 external photographic visual",
+    "description": "Two workers wearing hard hats examine machinery at an industrial facility. One points toward equipment while discussing safety protocols, emphasizing teamwork and attention to detail.",
+    "alt": {
+      "tm": "Senagat desgasynda howpsuzlyk barlagyny geçirýän hünärmenler",
+      "ru": "Специалисты проводят проверку безопасности на промышленном объекте",
+      "en": "Specialists conducting a safety inspection at an industrial facility"
+    },
+    "external": true,
+    "generated": false
+  },
+  {
+    "path": "/img/external/v64/computer-training.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=256007069",
+    "source": "Adobe Stock Free Collection",
+    "author": "Thannaree",
+    "credit": "Thannaree - stock.adobe.com",
+    "adobeAssetId": "256007069",
+    "license": "Adobe Stock Standard License — Free Collection",
+    "licenseUrl": "https://stock.adobe.com/license-terms",
+    "usage": "KÄMIRAN Training Center v64 external photographic visual",
+    "description": "Abstract blur people lecture in computer lab room, education or software training concept",
+    "alt": {
+      "tm": "Kompýuter synpynda okuw we bilim barlagy",
+      "ru": "Обучение и проверка знаний в компьютерном классе",
+      "en": "Training and knowledge assessment in a computer classroom"
+    },
+    "external": true,
+    "generated": false
+  },
+  {
+    "path": "/img/external/v64/quarry-truck.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=87219689",
+    "source": "Adobe Stock Free Collection",
+    "author": "freedom_naruk",
+    "credit": "freedom_naruk - stock.adobe.com",
+    "adobeAssetId": "87219689",
+    "license": "Adobe Stock Standard License — Free Collection",
+    "licenseUrl": "https://stock.adobe.com/license-terms",
+    "usage": "KÄMIRAN Training Center v64 external photographic visual",
+    "description": "quarry truck",
+    "alt": {
+      "tm": "Açyk kän meýdançasynda agyr magdan tehnikasy",
+      "ru": "Тяжёлая горная техника в открытом карьере",
+      "en": "Heavy mining equipment in an open pit"
+    },
+    "external": true,
+    "generated": false
+  },
+  {
+    "path": "/img/external/v64/worker-team-helmets.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=420781757",
+    "source": "Adobe Stock Free Collection",
+    "author": "theevening",
+    "credit": "theevening - stock.adobe.com",
+    "adobeAssetId": "420781757",
+    "license": "Adobe Stock Standard License — Free Collection",
+    "licenseUrl": "https://stock.adobe.com/license-terms",
+    "usage": "KÄMIRAN Training Center v64 external photographic visual",
+    "description": "worker team helmets",
+    "alt": {
+      "tm": "Gorag kaskalary bilen önümçilik hünärmenleriniň topary",
+      "ru": "Команда производственных специалистов в защитных касках",
+      "en": "Industrial team wearing safety helmets"
+    },
+    "external": true,
+    "generated": false
+  },
+  {
+    "path": "/img/external/v64/worker-portrait.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=482486514",
+    "source": "Adobe Stock Free Collection",
+    "author": "yaroslav astakhov",
+    "credit": "Kostiantyn - stock.adobe.com",
+    "adobeAssetId": "482486514",
+    "license": "Adobe Stock Standard License — Free Collection",
+    "licenseUrl": "https://stock.adobe.com/license-terms",
+    "usage": "KÄMIRAN Training Center v64 external photographic visual",
+    "description": "Joyful man construction worker looking at camera and smiling while keeping arms crossed",
+    "alt": {
+      "tm": "Gorag kaskaly önümçilik işgäri",
+      "ru": "Работник промышленного предприятия в защитной каске",
+      "en": "Industrial worker wearing a safety helmet"
+    },
+    "external": true,
+    "generated": false
+  },
+  {
+    "path": "/img/external/v64/classroom-training.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=492547321",
+    "source": "Adobe Stock Free Collection",
+    "author": "Adobe Stock contributor",
+    "credit": "Adobe Stock",
+    "adobeAssetId": "492547321",
+    "license": "Adobe Stock Standard License — Free Collection",
+    "licenseUrl": "https://stock.adobe.com/license-terms",
+    "usage": "KÄMIRAN Training Center v64 external photographic visual",
+    "description": "classroom training",
+    "alt": {
+      "tm": "Instruktor bilen korporatiw synp okuwy",
+      "ru": "Корпоративное обучение в классе с инструктором",
+      "en": "Corporate classroom training with an instructor"
+    },
+    "external": true,
+    "generated": false
+  },
+  {
+    "path": "/img/external/v64/ppe-equipment.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=276375713",
+    "source": "Adobe Stock Free Collection",
+    "author": "Adobe Stock contributor",
+    "credit": "Adobe Stock",
+    "adobeAssetId": "276375713",
+    "license": "Adobe Stock Standard License — Free Collection",
+    "licenseUrl": "https://stock.adobe.com/license-terms",
+    "usage": "KÄMIRAN Training Center v64 external photographic visual",
+    "description": "ppe equipment",
+    "alt": {
+      "tm": "Şahsy gorag serişdeleri we kaskalar",
+      "ru": "Средства индивидуальной защиты и каски",
+      "en": "Personal protective equipment and safety helmets"
+    },
+    "external": true,
+    "generated": false
+  },
+  {
+    "path": "/img/external/v64/dangerous-goods-inspection.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=595309490",
+    "source": "Adobe Stock Free Collection",
+    "author": "Aree.S",
+    "credit": "AREE - stock.adobe.com",
+    "adobeAssetId": "595309490",
+    "license": "Adobe Stock Standard License — Free Collection",
+    "licenseUrl": "https://stock.adobe.com/license-terms",
+    "usage": "KÄMIRAN Training Center v64 external photographic visual",
+    "description": "Security officers hold clipboards and inspect the storage of dangerous goods in the warehouse for operator safety such as explosions, radioactive, toxic gases, etc.",
+    "alt": {
+      "tm": "Howply ýükleriň bellikleri we gözegçilik sanawy",
+      "ru": "Маркировка опасных грузов и инспекционный лист",
+      "en": "Dangerous-goods labels and inspection checklist"
+    },
+    "external": true,
+    "generated": false
+  },
+  {
+    "path": "/img/external/v64/air-cargo-aircraft.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=161960493",
+    "source": "Adobe Stock Free Collection",
+    "author": "Prasit Rodphan",
+    "credit": "Prasit Rodphan - stock.adobe.com",
+    "adobeAssetId": "161960493",
+    "license": "Adobe Stock Standard License — Free Collection",
+    "licenseUrl": "https://stock.adobe.com/license-terms",
+    "usage": "KÄMIRAN Training Center v64 external photographic visual",
+    "description": "Loading cargo on plane in airport before flight.",
+    "alt": {
+      "tm": "Howa menzilinde ýük uçaryna hyzmat edilmegi",
+      "ru": "Обслуживание грузового самолёта в аэропорту",
+      "en": "Cargo aircraft handling at an airport"
+    },
+    "external": true,
+    "generated": false
+  },
+  {
+    "path": "/img/external/v64/mining-truck.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=406464189",
+    "source": "Adobe Stock Free Collection",
+    "author": "Saravut Whanset",
+    "credit": "saravut - stock.adobe.com",
+    "adobeAssetId": "406464189",
+    "license": "Adobe Stock Standard License — Free Collection",
+    "licenseUrl": "https://stock.adobe.com/license-terms",
+    "usage": "KÄMIRAN Training Center v64 external photographic visual",
+    "description": "Mining Truck,Open pit mining of iron ore and magnetite ores.Loading the iron ore into heavy dump truck at the opencast mining.",
+    "alt": {
+      "tm": "Açyk kän işlerinde iri magdan samoswaly",
+      "ru": "Большой карьерный самосвал на открытых горных работах",
+      "en": "Large mining truck in an open-pit operation"
+    },
+    "external": true,
+    "generated": false
+  },
+  {
+    "path": "/img/external/v64/crane-hook-close.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=357555591",
+    "source": "Adobe Stock Free Collection",
+    "author": "King  Climbers",
+    "credit": "Kings Access - stock.adobe.com",
+    "adobeAssetId": "357555591",
+    "license": "Adobe Stock Standard License — Free Collection",
+    "licenseUrl": "https://stock.adobe.com/license-terms",
+    "usage": "KÄMIRAN Training Center v64 external photographic visual",
+    "description": "crane hook close",
+    "alt": {
+      "tm": "Göteriji kranyň ilgisine gözegçilik",
+      "ru": "Контроль крюка грузоподъёмного крана",
+      "en": "Inspection of a lifting crane hook"
+    },
+    "external": true,
+    "generated": false
+  },
+  {
+    "path": "/img/external/v64/refinery-plant.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=refinery+plant",
+    "source": "Adobe Stock Free Collection",
+    "author": "JT Jeeraphun",
+    "credit": "JT Jeeraphun - stock.adobe.com",
+    "adobeAssetId": null,
+    "license": "Adobe Stock Standard License — Free Collection",
+    "licenseUrl": "https://stock.adobe.com/license-terms",
+    "usage": "KÄMIRAN Training Center v64 external photographic visual",
+    "description": "refinery plant",
+    "alt": {
+      "tm": "Nebit-gaz gaýtadan işleýän senagat desgasy",
+      "ru": "Нефтегазовый перерабатывающий промышленный объект",
+      "en": "Oil and gas processing industrial facility"
+    },
+    "external": true,
+    "generated": false,
+    "usageV68": "/tenders — блок «Отраслевой охват»"
+  },
+  {
+    "path": "/img/external/v64/tanker-highway.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=260384495",
+    "source": "Adobe Stock Free Collection",
+    "author": "Adobe Stock contributor",
+    "credit": "Adobe Stock",
+    "adobeAssetId": "260384495",
+    "license": "Adobe Stock Standard License — Free Collection",
+    "licenseUrl": "https://stock.adobe.com/license-terms",
+    "usage": "KÄMIRAN Training Center v64 external photographic visual",
+    "description": "tanker highway",
+    "alt": {
+      "tm": "Şosse ýolunda ýangyç daşaýan sisterna",
+      "ru": "Топливная автоцистерна на шоссе",
+      "en": "Fuel tanker travelling on a highway"
+    },
+    "external": true,
+    "generated": false
+  },
+  {
+    "path": "/img/external/v64/site-inspector-tablet.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=574144636",
+    "source": "Adobe Stock Free Collection",
+    "author": "tuiphotoengineer",
+    "credit": "tuiphotoengineer - stock.adobe.com",
+    "adobeAssetId": "574144636",
+    "license": "Adobe Stock Standard License — Free Collection",
+    "licenseUrl": "https://stock.adobe.com/license-terms",
+    "usage": "KÄMIRAN Training Center v64 external photographic visual",
+    "description": "Asian engineer with hardhat using tablet pc computer inspecting and working at construction site",
+    "alt": {
+      "tm": "Gurluşyk meýdançasynda planşet bilen barlag geçirýän inžener",
+      "ru": "Инженер с планшетом проводит инспекцию на площадке",
+      "en": "Engineer using a tablet during a site inspection"
+    },
+    "external": true,
+    "generated": false
+  },
+  {
+    "path": "/img/external/v64/boom-lift-pipeline.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=443549404",
+    "source": "Adobe Stock Free Collection",
+    "author": "chitsanupong",
+    "credit": "chitsanupong - stock.adobe.com",
+    "adobeAssetId": "443549404",
+    "license": "Adobe Stock Standard License — Free Collection",
+    "licenseUrl": "https://stock.adobe.com/license-terms",
+    "usage": "KÄMIRAN Training Center v64 external photographic visual",
+    "description": "Male workers in a boom lift of thickness pipeline oil inspection.",
+    "alt": {
+      "tm": "Turbageçirijide göteriji platformadan işlemek",
+      "ru": "Работы с подъёмной платформы на трубопроводном объекте",
+      "en": "Boom-lift work at a pipeline facility"
+    },
+    "external": true,
+    "generated": false
+  },
+  {
+    "path": "/img/external/v64/crane-rigging.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=199223103",
+    "source": "Adobe Stock Free Collection",
+    "author": "bignai",
+    "credit": "bignai - stock.adobe.com",
+    "adobeAssetId": "199223103",
+    "license": "Adobe Stock Standard License — Free Collection",
+    "licenseUrl": "https://stock.adobe.com/license-terms",
+    "usage": "KÄMIRAN Training Center v64 external photographic visual",
+    "description": "Construction worker with crane hook in building site",
+    "alt": {
+      "tm": "Göteriji kran bilen takelaž işleri",
+      "ru": "Такелажные работы с грузоподъёмным краном",
+      "en": "Rigging work with a lifting crane"
+    },
+    "external": true,
+    "generated": false
+  },
+  {
+    "path": "/img/external/v64/industrial-pumps.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=208722024",
+    "source": "Adobe Stock Free Collection",
+    "author": "ETAJOE",
+    "credit": "ETAJOE - stock.adobe.com",
+    "adobeAssetId": "208722024",
+    "license": "Adobe Stock Standard License — Free Collection",
+    "licenseUrl": "https://stock.adobe.com/license-terms",
+    "usage": "KÄMIRAN Training Center v64 external photographic visual",
+    "description": "Pump and steel pipelines of cooling tower at power plant",
+    "alt": {
+      "tm": "Senagat nasoslary we turbageçiriji enjamlary",
+      "ru": "Промышленные насосы и трубопроводное оборудование",
+      "en": "Industrial pumps and pipeline equipment"
+    },
+    "external": true,
+    "generated": false
+  },
+  {
+    "path": "/img/external/v64/freight-rail-yard.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=456913275",
+    "source": "Adobe Stock Free Collection",
+    "author": "TARAS RUDENKO",
+    "credit": "Taras Rudenko - stock.adobe.com",
+    "adobeAssetId": "456913275",
+    "license": "Adobe Stock Standard License — Free Collection",
+    "licenseUrl": "https://stock.adobe.com/license-terms",
+    "usage": "KÄMIRAN Training Center v64 external photographic visual",
+    "description": "Railway station of freight trains from a height at sunset",
+    "alt": {
+      "tm": "Ýük wagonlary bolan demir ýol terminaly",
+      "ru": "Железнодорожный терминал с грузовыми вагонами",
+      "en": "Rail freight terminal with cargo wagons"
+    },
+    "external": true,
+    "generated": false
+  },
+  {
+    "path": "/img/external/v64/rail-tank-wagons.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=330419503",
+    "source": "Adobe Stock Free Collection",
+    "author": "BigBlues",
+    "credit": "BigBlues - stock.adobe.com",
+    "adobeAssetId": "330419503",
+    "license": "Adobe Stock Standard License — Free Collection",
+    "licenseUrl": "https://stock.adobe.com/license-terms",
+    "usage": "KÄMIRAN Training Center v64 external photographic visual",
+    "description": "Black freight train wagons having oil tankers waiting on the rails againt sunrise sky",
+    "alt": {
+      "tm": "Howply ýükler üçin demir ýol sisternalary",
+      "ru": "Железнодорожные цистерны для опасных грузов",
+      "en": "Rail tank wagons for dangerous goods"
+    },
+    "external": true,
+    "generated": false
+  },
+  {
+    "path": "/img/external/v64/cargo-ship-port.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=398914863",
+    "source": "Adobe Stock Free Collection",
+    "author": "Yellow Boat",
+    "credit": "Yellow Boat - stock.adobe.com",
+    "adobeAssetId": "398914863",
+    "license": "Adobe Stock Standard License — Free Collection",
+    "licenseUrl": "https://stock.adobe.com/license-terms",
+    "usage": "KÄMIRAN Training Center v64 external photographic visual",
+    "description": "Crane loading cargo container to container ship stand by in the international terminal logistic sea port  concept freight shipping by ship at sunset",
+    "alt": {
+      "tm": "Deňiz portunda konteýner ýük gämisi",
+      "ru": "Контейнерное грузовое судно в морском порту",
+      "en": "Container cargo ship at a seaport"
+    },
+    "external": true,
+    "generated": false,
+    "usageV68": "/tenders — главный фотобаннер"
+  },
+  {
+    "path": "/img/external/v64/construction-team-sunset.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=332688827",
+    "source": "Adobe Stock Free Collection",
+    "author": "P.Chotthanawarapong",
+    "credit": "JU.STOCKER - stock.adobe.com",
+    "adobeAssetId": "332688827",
+    "license": "Adobe Stock Standard License — Free Collection",
+    "licenseUrl": "https://stock.adobe.com/license-terms",
+    "usage": "KÄMIRAN Training Center v64 external photographic visual",
+    "description": "Silhouette of Engineer and worker on building site, construction site at sunset in evening time.",
+    "alt": {
+      "tm": "Gurluşyk meýdançasynda hünärmenler topary",
+      "ru": "Команда специалистов на строительной площадке",
+      "en": "Team of specialists at a construction site"
+    },
+    "external": true,
+    "generated": false
+  },
+  {
+    "path": "/img/external/v64/boiler-room.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=572871545",
+    "source": "Adobe Stock Free Collection",
+    "author": "guruXOX",
+    "credit": "guruXOX - stock.adobe.com",
+    "adobeAssetId": "572871545",
+    "license": "Adobe Stock Standard License — Free Collection",
+    "licenseUrl": "https://stock.adobe.com/license-terms",
+    "usage": "KÄMIRAN Training Center v64 external photographic visual",
+    "description": "Huge industrial boiler services and air handling unit in the ventilation plant room with ductworks and insulated pipelines",
+    "alt": {
+      "tm": "Senagat gazanhanasynyň enjamlary we turbalary",
+      "ru": "Оборудование и трубопроводы промышленной котельной",
+      "en": "Equipment and piping in an industrial boiler room"
+    },
+    "external": true,
+    "generated": false
+  },
+  {
+    "path": "/img/external/v64/road-tanker-rear.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=260384495",
+    "source": "Adobe Stock Free Collection",
+    "author": "BigBlues",
+    "credit": "BigBlues - stock.adobe.com",
+    "adobeAssetId": "260384495",
+    "license": "Adobe Stock Standard License — Free Collection",
+    "licenseUrl": "https://stock.adobe.com/license-terms",
+    "usage": "KÄMIRAN Training Center v64 external photographic visual",
+    "description": "road tanker rear",
+    "alt": {
+      "tm": "Howply ýük daşaýan awtosisternanyň tehniki ýagdaýy",
+      "ru": "Техническое состояние автоцистерны опасных грузов",
+      "en": "Technical condition of a dangerous-goods road tanker"
+    },
+    "external": true,
+    "generated": false
+  },
+  {
+    "path": "/img/external/v64/pipeline-inspection.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=528351492",
+    "source": "Adobe Stock Free Collection",
+    "author": "chitsanupong",
+    "credit": "chitsanupong - stock.adobe.com",
+    "adobeAssetId": "528351492",
+    "license": "Adobe Stock Standard License — Free Collection",
+    "licenseUrl": "https://stock.adobe.com/license-terms",
+    "usage": "KÄMIRAN Training Center v64 external photographic visual",
+    "description": "Male worker inspection at steel long pipes and pipe elbow in station oil factory during refinery valve of visual check record pipeline oil and gas industry",
+    "alt": {
+      "tm": "Nebit-gaz turbageçirijisinde tehniki barlag",
+      "ru": "Техническая инспекция нефтегазового трубопровода",
+      "en": "Technical inspection of an oil and gas pipeline"
+    },
+    "external": true,
+    "generated": false
+  },
+  {
+    "path": "/img/external/v64/river-barges-aerial.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=629721316",
+    "source": "Adobe Stock Free Collection",
+    "author": "Seneca CDR",
+    "credit": "Seneca CDR - stock.adobe.com",
+    "adobeAssetId": "629721316",
+    "license": "Adobe Stock Standard License — Free Collection",
+    "licenseUrl": "https://stock.adobe.com/license-terms",
+    "usage": "KÄMIRAN Training Center v64 external photographic visual",
+    "description": "Aerial view of tugboat pushing barges up a river",
+    "alt": {
+      "tm": "Derýa boýunça ýük daşaýan baržalar",
+      "ru": "Грузовые баржи на внутреннем водном пути",
+      "en": "Cargo barges on an inland waterway"
+    },
+    "external": true,
+    "generated": false
+  },
+  {
+    "path": "/img/external/v64/maintenance-inspection.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=345603693",
+    "source": "Adobe Stock Free Collection",
+    "author": "Shutter B",
+    "credit": "Shutter B - stock.adobe.com",
+    "adobeAssetId": "345603693",
+    "license": "Adobe Stock Standard License — Free Collection",
+    "licenseUrl": "https://stock.adobe.com/license-terms",
+    "usage": "KÄMIRAN Training Center v64 external photographic visual",
+    "description": "Panoranic industry maintenance engineer wearing uniform and safety helmet under inspection and checking production process on factory station by digital tablet. Industry, Engineer, construction concept.",
+    "alt": {
+      "tm": "Önümçilik enjamyna tehniki hyzmat we barlag",
+      "ru": "Техническое обслуживание и инспекция промышленного оборудования",
+      "en": "Maintenance and inspection of industrial equipment"
+    },
+    "external": true,
+    "generated": false
+  },
+  {
+    "path": "/img/external/v64/gas-pipeline-network.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=502464061",
+    "source": "Adobe Stock Free Collection",
+    "author": "Adobe Stock contributor",
+    "credit": "Adobe Stock",
+    "adobeAssetId": "502464061",
+    "license": "Adobe Stock Standard License — Free Collection",
+    "licenseUrl": "https://stock.adobe.com/license-terms",
+    "usage": "KÄMIRAN Training Center v64 external photographic visual",
+    "description": "gas pipeline network",
+    "alt": {
+      "tm": "Gaz geçiriji turbalaryň önümçilik ulgamy",
+      "ru": "Промышленная сеть газопроводов",
+      "en": "Industrial gas pipeline network"
+    },
+    "external": true,
+    "generated": false
+  },
+  {
+    "path": "/img/external/v64/open-pit-quarry.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=316061079",
+    "source": "Adobe Stock Free Collection",
+    "author": "JT Jeeraphun",
+    "credit": "JT Jeeraphun - stock.adobe.com",
+    "adobeAssetId": "316061079",
+    "license": "Adobe Stock Standard License — Free Collection",
+    "licenseUrl": "https://stock.adobe.com/license-terms",
+    "usage": "KÄMIRAN Training Center v64 external photographic visual",
+    "description": "Aerial view of opencast mining quarry with lots of machinery at work - view from above.This area has been mined for copper, silver, gold, and other minerals,Thailand",
+    "alt": {
+      "tm": "Açyk kän we magdan gazyp alyş meýdançasy",
+      "ru": "Открытый карьер и горнодобывающая площадка",
+      "en": "Open-pit quarry and mining site"
+    },
+    "external": true,
+    "generated": false
+  },
+  {
+    "path": "/img/external/v64/industrial-machine-inspection.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=industrial+machine+inspection",
+    "source": "Adobe Stock Free Collection",
+    "author": "Adobe Stock contributor",
+    "credit": "Adobe Stock",
+    "adobeAssetId": null,
+    "license": "Adobe Stock Standard License — Free Collection",
+    "licenseUrl": "https://stock.adobe.com/license-terms",
+    "usage": "KÄMIRAN Training Center v64 external photographic visual",
+    "description": "industrial machine inspection",
+    "alt": {
+      "tm": "Önümçilik enjamyny barlaýan hünärmen",
+      "ru": "Специалист проверяет промышленное оборудование",
+      "en": "Specialist inspecting industrial equipment"
+    },
+    "external": true,
+    "generated": false
+  },
+  {
+    "path": "/img/external/v64/factory-worker-portrait.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=530677150",
+    "source": "Adobe Stock Free Collection",
+    "author": "Adobe Stock contributor",
+    "credit": "Adobe Stock",
+    "adobeAssetId": "530677150",
+    "license": "Adobe Stock Standard License — Free Collection",
+    "licenseUrl": "https://stock.adobe.com/license-terms",
+    "usage": "KÄMIRAN Training Center v64 external photographic visual",
+    "description": "factory worker portrait",
+    "alt": {
+      "tm": "Zawodda gorag kaskaly hünärmen",
+      "ru": "Специалист в защитной каске на заводе",
+      "en": "Factory specialist wearing a safety helmet"
+    },
+    "external": true,
+    "generated": false
+  },
+  {
+    "path": "/img/external/v64/hazardous-drums-inspection.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=683479753",
+    "source": "Adobe Stock Free Collection",
+    "author": "Adobe Stock contributor",
+    "credit": "Adobe Stock",
+    "adobeAssetId": "683479753",
+    "license": "Adobe Stock Standard License — Free Collection",
+    "licenseUrl": "https://stock.adobe.com/license-terms",
+    "usage": "KÄMIRAN Training Center v64 external photographic visual",
+    "description": "hazardous drums inspection",
+    "alt": {
+      "tm": "Ammarda howply himiki gaplary barlaýan işgärler",
+      "ru": "Работники проверяют опасные химические ёмкости на складе",
+      "en": "Workers inspecting hazardous chemical drums in a warehouse"
+    },
+    "external": true,
+    "generated": false
+  },
+  {
+    "path": "/img/external/v64/air-cargo-pallets.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=air+cargo+pallets",
+    "source": "Adobe Stock Free Collection",
+    "author": "Adobe Stock contributor",
+    "credit": "Adobe Stock",
+    "adobeAssetId": null,
+    "license": "Adobe Stock Standard License — Free Collection",
+    "licenseUrl": "https://stock.adobe.com/license-terms",
+    "usage": "KÄMIRAN Training Center v64 external photographic visual",
+    "description": "air cargo pallets",
+    "alt": {
+      "tm": "Ýük uçaryna palet ýükleriniň ýerleşdirilmegi",
+      "ru": "Погрузка паллетированного груза в самолёт",
+      "en": "Loading palletized cargo onto an aircraft"
+    },
+    "external": true,
+    "generated": false
+  },
+  {
+    "path": "/img/external/v64/river-cargo-vessel.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=617521982",
+    "source": "Adobe Stock Free Collection",
+    "author": "Adobe Stock contributor",
+    "credit": "Adobe Stock",
+    "adobeAssetId": "617521982",
+    "license": "Adobe Stock Standard License — Free Collection",
+    "licenseUrl": "https://stock.adobe.com/license-terms",
+    "usage": "KÄMIRAN Training Center v64 external photographic visual",
+    "description": "river cargo vessel",
+    "alt": {
+      "tm": "Derýa boýunça hereket edýän ýük gämisi",
+      "ru": "Грузовое судно на внутреннем водном пути",
+      "en": "Cargo vessel on an inland waterway"
+    },
+    "external": true,
+    "generated": false
+  },
+  {
+    "path": "/img/external/v64/container-ship-aerial.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=473092747",
+    "source": "Adobe Stock Free Collection",
+    "author": "Adobe Stock contributor",
+    "credit": "Adobe Stock",
+    "adobeAssetId": "473092747",
+    "license": "Adobe Stock Standard License — Free Collection",
+    "licenseUrl": "https://stock.adobe.com/license-terms",
+    "usage": "KÄMIRAN Training Center v64 external photographic visual",
+    "description": "container ship aerial",
+    "alt": {
+      "tm": "Konteýner ýük gämisiniň ýokardan görnüşi",
+      "ru": "Контейнерное грузовое судно с высоты",
+      "en": "Aerial view of a container cargo ship"
+    },
+    "external": true,
+    "generated": false
+  },
+  {
+    "path": "/img/external/v64/quarry-blasting.jpg",
+    "sourceUrl": "https://stock.adobe.com/search?k=441394362",
+    "source": "Adobe Stock Free Collection",
+    "author": "Adobe Stock contributor",
+    "credit": "Adobe Stock",
+    "adobeAssetId": "441394362",
+    "license": "Adobe Stock Standard License — Free Collection",
+    "licenseUrl": "https://stock.adobe.com/license-terms",
+    "usage": "KÄMIRAN Training Center v64 external photographic visual",
+    "description": "quarry blasting",
+    "alt": {
+      "tm": "Karýerde dolandyrylýan partladyş işleri",
+      "ru": "Контролируемые взрывные работы в карьере",
+      "en": "Controlled blasting work in a quarry"
+    },
+    "external": true,
+    "generated": false
+  },
+  {
+    "path": "/img/certificates/kamiran-certificate-reference.png",
+    "sourceUrl": "user-upload://Programma №1 - 0003(1).png",
+    "source": "KÄMIRAN supplied certificate sample",
+    "author": "KÄMIRAN Individual Enterprise",
+    "license": "User-provided corporate document; rights controlled by KÄMIRAN",
+    "usage": "Reference only for the certificate-style web mockup; blank demonstration number 0000000",
+    "alt": {
+      "tm": "KÄMIRAN şahadatnamasynyň hakyky nusgasy",
+      "ru": "Реальный образец сертификата KÄMIRAN",
+      "en": "Original KÄMIRAN certificate sample"
+    },
+    "external": false,
+    "generated": false
+  }
+]

@@ -1,0 +1,2007 @@
+{
+  "pass": true,
+  "checks": [
+    {
+      "name": "All 11 pages directly selectable in admin",
+      "pass": true
+    },
+    {
+      "name": "Each page has a direct sidebar entry",
+      "pass": true
+    },
+    {
+      "name": "Public certificates flagged off in admin",
+      "pass": true
+    },
+    {
+      "name": "Actual draft HTML renders in preview",
+      "pass": true
+    },
+    {
+      "name": "Certificate nav absent from public DOM",
+      "pass": true
+    },
+    {
+      "name": "Header stays in one row without overlap",
+      "pass": true
+    },
+    {
+      "name": "Builder selects page home",
+      "pass": true
+    },
+    {
+      "name": "Seven editor tabs home",
+      "pass": true
+    },
+    {
+      "name": "Font and dimensions home",
+      "pass": true
+    },
+    {
+      "name": "Video upload available home",
+      "pass": true
+    },
+    {
+      "name": "Builder selects page catalog",
+      "pass": true
+    },
+    {
+      "name": "Seven editor tabs catalog",
+      "pass": true
+    },
+    {
+      "name": "Font and dimensions catalog",
+      "pass": true
+    },
+    {
+      "name": "Video upload available catalog",
+      "pass": true
+    },
+    {
+      "name": "Builder selects page company",
+      "pass": true
+    },
+    {
+      "name": "Seven editor tabs company",
+      "pass": true
+    },
+    {
+      "name": "Font and dimensions company",
+      "pass": true
+    },
+    {
+      "name": "Video upload available company",
+      "pass": true
+    },
+    {
+      "name": "Builder selects page enterprise",
+      "pass": true
+    },
+    {
+      "name": "Seven editor tabs enterprise",
+      "pass": true
+    },
+    {
+      "name": "Font and dimensions enterprise",
+      "pass": true
+    },
+    {
+      "name": "Video upload available enterprise",
+      "pass": true
+    },
+    {
+      "name": "Builder selects page tenders",
+      "pass": true
+    },
+    {
+      "name": "Seven editor tabs tenders",
+      "pass": true
+    },
+    {
+      "name": "Font and dimensions tenders",
+      "pass": true
+    },
+    {
+      "name": "Video upload available tenders",
+      "pass": true
+    },
+    {
+      "name": "Builder selects page construction",
+      "pass": true
+    },
+    {
+      "name": "Seven editor tabs construction",
+      "pass": true
+    },
+    {
+      "name": "Font and dimensions construction",
+      "pass": true
+    },
+    {
+      "name": "Video upload available construction",
+      "pass": true
+    },
+    {
+      "name": "Builder selects page news",
+      "pass": true
+    },
+    {
+      "name": "Seven editor tabs news",
+      "pass": true
+    },
+    {
+      "name": "Font and dimensions news",
+      "pass": true
+    },
+    {
+      "name": "Video upload available news",
+      "pass": true
+    },
+    {
+      "name": "Builder selects page contacts",
+      "pass": true
+    },
+    {
+      "name": "Seven editor tabs contacts",
+      "pass": true
+    },
+    {
+      "name": "Font and dimensions contacts",
+      "pass": true
+    },
+    {
+      "name": "Video upload available contacts",
+      "pass": true
+    },
+    {
+      "name": "Builder selects page certificates",
+      "pass": true
+    },
+    {
+      "name": "Seven editor tabs certificates",
+      "pass": true
+    },
+    {
+      "name": "Font and dimensions certificates",
+      "pass": true
+    },
+    {
+      "name": "Video upload available certificates",
+      "pass": true
+    },
+    {
+      "name": "Each tender card is individually editable",
+      "pass": true
+    },
+    {
+      "name": "Image physically uploaded through picker",
+      "pass": true
+    },
+    {
+      "name": "Document attached to section",
+      "pass": true
+    },
+    {
+      "name": "Video uploaded through browser controls",
+      "pass": true
+    },
+    {
+      "name": "Unpublished video blocked to guests",
+      "pass": true
+    },
+    {
+      "name": "Draft stored on server",
+      "pass": true
+    },
+    {
+      "name": "Unpublished content not visible",
+      "pass": true
+    },
+    {
+      "name": "Published heading visible",
+      "pass": true
+    },
+    {
+      "name": "Published font actually applied",
+      "pass": true
+    },
+    {
+      "name": "Image height actually applied",
+      "pass": true
+    },
+    {
+      "name": "Published array item visible",
+      "pass": true
+    },
+    {
+      "name": "Document accessible after publish",
+      "pass": true
+    },
+    {
+      "name": "Video accessible after publish",
+      "pass": true
+    },
+    {
+      "name": "Video element rendered in actual section",
+      "pass": true
+    },
+    {
+      "name": "Browser can decode uploaded WebM container",
+      "pass": true
+    },
+    {
+      "name": "Reopened font retained",
+      "pass": true
+    },
+    {
+      "name": "Actual contact phone changed",
+      "pass": true
+    },
+    {
+      "name": "Actual submit label changed",
+      "pass": true
+    },
+    {
+      "name": "Edited course record appears on its own page",
+      "pass": true
+    },
+    {
+      "name": "Disabled block absent from public DOM",
+      "pass": true
+    },
+    {
+      "name": "Video blocked after disabling section",
+      "pass": true
+    },
+    {
+      "name": "New page created through editor",
+      "pass": true
+    },
+    {
+      "name": "New page route and section are published",
+      "pass": true
+    },
+    {
+      "name": "New page menu link is rendered",
+      "pass": true
+    },
+    {
+      "name": "Hero media is outside slides",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow / tm 1640",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent / tm 1640",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide / tm 1640",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /catalog tm 1640",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /catalog tm 1640",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /catalog tm 1640",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /company tm 1640",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /company tm 1640",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /company tm 1640",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /enterprise tm 1640",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /enterprise tm 1640",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /enterprise tm 1640",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /tenders tm 1640",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /tenders tm 1640",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /tenders tm 1640",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /construction tm 1640",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /construction tm 1640",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /construction tm 1640",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /news tm 1640",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /news tm 1640",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /news tm 1640",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /contacts tm 1640",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /contacts tm 1640",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /contacts tm 1640",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow / tm 1366",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent / tm 1366",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide / tm 1366",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /catalog tm 1366",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /catalog tm 1366",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /catalog tm 1366",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /company tm 1366",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /company tm 1366",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /company tm 1366",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /enterprise tm 1366",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /enterprise tm 1366",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /enterprise tm 1366",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /tenders tm 1366",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /tenders tm 1366",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /tenders tm 1366",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /construction tm 1366",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /construction tm 1366",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /construction tm 1366",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /news tm 1366",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /news tm 1366",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /news tm 1366",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /contacts tm 1366",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /contacts tm 1366",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /contacts tm 1366",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow / tm 1024",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent / tm 1024",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide / tm 1024",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /catalog tm 1024",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /catalog tm 1024",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /catalog tm 1024",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /company tm 1024",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /company tm 1024",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /company tm 1024",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /enterprise tm 1024",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /enterprise tm 1024",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /enterprise tm 1024",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /tenders tm 1024",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /tenders tm 1024",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /tenders tm 1024",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /construction tm 1024",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /construction tm 1024",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /construction tm 1024",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /news tm 1024",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /news tm 1024",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /news tm 1024",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /contacts tm 1024",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /contacts tm 1024",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /contacts tm 1024",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow / tm 768",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent / tm 768",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide / tm 768",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /catalog tm 768",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /catalog tm 768",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /catalog tm 768",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /company tm 768",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /company tm 768",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /company tm 768",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /enterprise tm 768",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /enterprise tm 768",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /enterprise tm 768",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /tenders tm 768",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /tenders tm 768",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /tenders tm 768",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /construction tm 768",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /construction tm 768",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /construction tm 768",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /news tm 768",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /news tm 768",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /news tm 768",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /contacts tm 768",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /contacts tm 768",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /contacts tm 768",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow / tm 390",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent / tm 390",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide / tm 390",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /catalog tm 390",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /catalog tm 390",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /catalog tm 390",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /company tm 390",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /company tm 390",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /company tm 390",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /enterprise tm 390",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /enterprise tm 390",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /enterprise tm 390",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /tenders tm 390",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /tenders tm 390",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /tenders tm 390",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /construction tm 390",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /construction tm 390",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /construction tm 390",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /news tm 390",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /news tm 390",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /news tm 390",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /contacts tm 390",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /contacts tm 390",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /contacts tm 390",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow / tm 320",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent / tm 320",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide / tm 320",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /catalog tm 320",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /catalog tm 320",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /catalog tm 320",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /company tm 320",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /company tm 320",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /company tm 320",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /enterprise tm 320",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /enterprise tm 320",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /enterprise tm 320",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /tenders tm 320",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /tenders tm 320",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /tenders tm 320",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /construction tm 320",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /construction tm 320",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /construction tm 320",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /news tm 320",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /news tm 320",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /news tm 320",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /contacts tm 320",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /contacts tm 320",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /contacts tm 320",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow / ru 1640",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent / ru 1640",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide / ru 1640",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /catalog ru 1640",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /catalog ru 1640",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /catalog ru 1640",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /company ru 1640",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /company ru 1640",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /company ru 1640",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /enterprise ru 1640",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /enterprise ru 1640",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /enterprise ru 1640",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /tenders ru 1640",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /tenders ru 1640",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /tenders ru 1640",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /construction ru 1640",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /construction ru 1640",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /construction ru 1640",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /news ru 1640",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /news ru 1640",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /news ru 1640",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /contacts ru 1640",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /contacts ru 1640",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /contacts ru 1640",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow / ru 1366",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent / ru 1366",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide / ru 1366",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /catalog ru 1366",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /catalog ru 1366",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /catalog ru 1366",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /company ru 1366",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /company ru 1366",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /company ru 1366",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /enterprise ru 1366",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /enterprise ru 1366",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /enterprise ru 1366",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /tenders ru 1366",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /tenders ru 1366",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /tenders ru 1366",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /construction ru 1366",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /construction ru 1366",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /construction ru 1366",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /news ru 1366",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /news ru 1366",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /news ru 1366",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /contacts ru 1366",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /contacts ru 1366",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /contacts ru 1366",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow / ru 1024",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent / ru 1024",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide / ru 1024",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /catalog ru 1024",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /catalog ru 1024",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /catalog ru 1024",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /company ru 1024",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /company ru 1024",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /company ru 1024",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /enterprise ru 1024",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /enterprise ru 1024",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /enterprise ru 1024",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /tenders ru 1024",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /tenders ru 1024",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /tenders ru 1024",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /construction ru 1024",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /construction ru 1024",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /construction ru 1024",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /news ru 1024",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /news ru 1024",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /news ru 1024",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /contacts ru 1024",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /contacts ru 1024",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /contacts ru 1024",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow / ru 768",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent / ru 768",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide / ru 768",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /catalog ru 768",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /catalog ru 768",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /catalog ru 768",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /company ru 768",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /company ru 768",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /company ru 768",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /enterprise ru 768",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /enterprise ru 768",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /enterprise ru 768",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /tenders ru 768",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /tenders ru 768",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /tenders ru 768",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /construction ru 768",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /construction ru 768",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /construction ru 768",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /news ru 768",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /news ru 768",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /news ru 768",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /contacts ru 768",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /contacts ru 768",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /contacts ru 768",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow / ru 390",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent / ru 390",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide / ru 390",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /catalog ru 390",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /catalog ru 390",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /catalog ru 390",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /company ru 390",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /company ru 390",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /company ru 390",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /enterprise ru 390",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /enterprise ru 390",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /enterprise ru 390",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /tenders ru 390",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /tenders ru 390",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /tenders ru 390",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /construction ru 390",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /construction ru 390",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /construction ru 390",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /news ru 390",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /news ru 390",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /news ru 390",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /contacts ru 390",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /contacts ru 390",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /contacts ru 390",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow / ru 320",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent / ru 320",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide / ru 320",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /catalog ru 320",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /catalog ru 320",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /catalog ru 320",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /company ru 320",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /company ru 320",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /company ru 320",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /enterprise ru 320",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /enterprise ru 320",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /enterprise ru 320",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /tenders ru 320",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /tenders ru 320",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /tenders ru 320",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /construction ru 320",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /construction ru 320",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /construction ru 320",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /news ru 320",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /news ru 320",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /news ru 320",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /contacts ru 320",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /contacts ru 320",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /contacts ru 320",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow / en 1640",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent / en 1640",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide / en 1640",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /catalog en 1640",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /catalog en 1640",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /catalog en 1640",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /company en 1640",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /company en 1640",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /company en 1640",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /enterprise en 1640",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /enterprise en 1640",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /enterprise en 1640",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /tenders en 1640",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /tenders en 1640",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /tenders en 1640",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /construction en 1640",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /construction en 1640",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /construction en 1640",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /news en 1640",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /news en 1640",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /news en 1640",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /contacts en 1640",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /contacts en 1640",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /contacts en 1640",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow / en 1366",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent / en 1366",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide / en 1366",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /catalog en 1366",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /catalog en 1366",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /catalog en 1366",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /company en 1366",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /company en 1366",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /company en 1366",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /enterprise en 1366",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /enterprise en 1366",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /enterprise en 1366",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /tenders en 1366",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /tenders en 1366",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /tenders en 1366",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /construction en 1366",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /construction en 1366",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /construction en 1366",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /news en 1366",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /news en 1366",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /news en 1366",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /contacts en 1366",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /contacts en 1366",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /contacts en 1366",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow / en 1024",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent / en 1024",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide / en 1024",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /catalog en 1024",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /catalog en 1024",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /catalog en 1024",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /company en 1024",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /company en 1024",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /company en 1024",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /enterprise en 1024",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /enterprise en 1024",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /enterprise en 1024",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /tenders en 1024",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /tenders en 1024",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /tenders en 1024",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /construction en 1024",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /construction en 1024",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /construction en 1024",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /news en 1024",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /news en 1024",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /news en 1024",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /contacts en 1024",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /contacts en 1024",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /contacts en 1024",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow / en 768",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent / en 768",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide / en 768",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /catalog en 768",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /catalog en 768",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /catalog en 768",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /company en 768",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /company en 768",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /company en 768",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /enterprise en 768",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /enterprise en 768",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /enterprise en 768",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /tenders en 768",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /tenders en 768",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /tenders en 768",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /construction en 768",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /construction en 768",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /construction en 768",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /news en 768",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /news en 768",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /news en 768",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /contacts en 768",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /contacts en 768",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /contacts en 768",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow / en 390",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent / en 390",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide / en 390",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /catalog en 390",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /catalog en 390",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /catalog en 390",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /company en 390",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /company en 390",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /company en 390",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /enterprise en 390",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /enterprise en 390",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /enterprise en 390",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /tenders en 390",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /tenders en 390",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /tenders en 390",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /construction en 390",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /construction en 390",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /construction en 390",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /news en 390",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /news en 390",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /news en 390",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /contacts en 390",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /contacts en 390",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /contacts en 390",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow / en 320",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent / en 320",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide / en 320",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /catalog en 320",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /catalog en 320",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /catalog en 320",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /company en 320",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /company en 320",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /company en 320",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /enterprise en 320",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /enterprise en 320",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /enterprise en 320",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /tenders en 320",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /tenders en 320",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /tenders en 320",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /construction en 320",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /construction en 320",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /construction en 320",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /news en 320",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /news en 320",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /news en 320",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow /contacts en 320",
+      "pass": true
+    },
+    {
+      "name": "Certificates absent /contacts en 320",
+      "pass": true
+    },
+    {
+      "name": "Header elements do not collide /contacts en 320",
+      "pass": true
+    },
+    {
+      "name": "No application JavaScript exceptions",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "method": "Chromium actual markup/scripts/styles with Node HTTP/API transport adapter; native navigation/iframe messaging and physical devices excluded"
+}

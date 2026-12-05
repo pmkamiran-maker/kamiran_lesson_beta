@@ -1,0 +1,123 @@
+{
+  "pass": true,
+  "checks": [
+    {
+      "name": "Administrator lands in the visible builder",
+      "pass": true
+    },
+    {
+      "name": "Saved preview renders real tender content",
+      "pass": true
+    },
+    {
+      "name": "Block editor opens",
+      "pass": true
+    },
+    {
+      "name": "Five editor tabs",
+      "pass": true
+    },
+    {
+      "name": "Three cards with separate image controls",
+      "pass": true
+    },
+    {
+      "name": "Second card preview changes independently",
+      "pass": true
+    },
+    {
+      "name": "First card retains its photo",
+      "pass": true
+    },
+    {
+      "name": "A real document uploads through the file picker",
+      "pass": true
+    },
+    {
+      "name": "Saving a block writes a server-side draft",
+      "pass": true
+    },
+    {
+      "name": "Unpublished document not accessible to guest",
+      "pass": true
+    },
+    {
+      "name": "Draft heading not yet public",
+      "pass": true
+    },
+    {
+      "name": "Publication from CMS succeeds",
+      "pass": true
+    },
+    {
+      "name": "Published heading rendered",
+      "pass": true
+    },
+    {
+      "name": "Published width applied",
+      "pass": true
+    },
+    {
+      "name": "Published photo size applied",
+      "pass": true
+    },
+    {
+      "name": "Published attachment accessible",
+      "pass": true
+    },
+    {
+      "name": "Published new photo used in second card",
+      "pass": true
+    },
+    {
+      "name": "Editor reload keeps size fields",
+      "pass": true
+    },
+    {
+      "name": "Hidden block removed from public render",
+      "pass": true
+    },
+    {
+      "name": "Attachment closes when block hidden",
+      "pass": true
+    },
+    {
+      "name": "Hidden block visible only in admin preview",
+      "pass": true
+    },
+    {
+      "name": "New page selected in builder",
+      "pass": true
+    },
+    {
+      "name": "New page has working route and heading",
+      "pass": true
+    },
+    {
+      "name": "New page appears in navigation",
+      "pass": true
+    },
+    {
+      "name": "Built-in editor has fields, not a JSON-only textarea",
+      "pass": true
+    },
+    {
+      "name": "Uploaded file visible in file manager",
+      "pass": true
+    },
+    {
+      "name": "First-login owner gets password setup explanation",
+      "pass": true
+    },
+    {
+      "name": "Pending owner cannot bypass setup with direct admin URL",
+      "pass": true
+    },
+    {
+      "name": "No JavaScript application errors",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "method": "Chromium HTML/API local adapter; actual iframe response rendered using set_content. Native navigation and iframe postMessage excluded."
+}

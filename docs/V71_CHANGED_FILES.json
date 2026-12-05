@@ -1,0 +1,98 @@
+[
+  {
+    "path": "README_RU.md",
+    "status": "changed"
+  },
+  {
+    "path": "package.json",
+    "status": "changed"
+  },
+  {
+    "path": "server.js",
+    "status": "changed"
+  },
+  {
+    "path": "docs/V71_BROWSER_RESULTS.json",
+    "status": "new"
+  },
+  {
+    "path": "docs/V71_INSTALL_RU.md",
+    "status": "new"
+  },
+  {
+    "path": "docs/V70_README_ARCHIVE.md",
+    "status": "new"
+  },
+  {
+    "path": "docs/V71_PRESERVATION.json",
+    "status": "new"
+  },
+  {
+    "path": "docs/V71_VISUAL_BUILDER_RU.md",
+    "status": "new"
+  },
+  {
+    "path": "scripts/visual-bridge-test.js",
+    "status": "new"
+  },
+  {
+    "path": "scripts/visual-builder-browser-test.py",
+    "status": "new"
+  },
+  {
+    "path": "scripts/visual_browser_transport.py",
+    "status": "new"
+  },
+  {
+    "path": "public/css/kamiran-visual-builder.css",
+    "status": "new"
+  },
+  {
+    "path": "public/js/admin.js",
+    "status": "changed"
+  },
+  {
+    "path": "public/js/visual-canvas.js",
+    "status": "new"
+  },
+  {
+    "path": "public/js/visual-builder.js",
+    "status": "new"
+  },
+  {
+    "path": "public/js/app.js",
+    "status": "changed"
+  },
+  {
+    "path": "docs/screenshots/v71/room-text-inline.png",
+    "status": "new"
+  },
+  {
+    "path": "docs/screenshots/v71/room-video-upload.png",
+    "status": "new"
+  },
+  {
+    "path": "docs/screenshots/v71/room-fonts-live.png",
+    "status": "new"
+  },
+  {
+    "path": "docs/screenshots/v71/room-sections-style.png",
+    "status": "new"
+  },
+  {
+    "path": "docs/screenshots/v71/admin-phone-properties.png",
+    "status": "new"
+  },
+  {
+    "path": "docs/screenshots/v71/room-contact-data.png",
+    "status": "new"
+  },
+  {
+    "path": "docs/screenshots/v71/room-mobile-preview.png",
+    "status": "new"
+  },
+  {
+    "path": "docs/screenshots/v71/room-photo-upload.png",
+    "status": "new"
+  }
+]

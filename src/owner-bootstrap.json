@@ -1,0 +1,8 @@
+{
+  "version": 66,
+  "email": "admin@kamiran.test",
+  "firstName": "Администратор",
+  "lastName": "KÄMIRAN",
+  "passwordSalt": "6692b99ef6c661ff978a5bbe63c2f56f",
+  "passwordHash": "0acbcb4e9c8cc17b5dcf83107ca95c8e35c9209aef25af391511e6c2d7eb1082a61325714f0f7c81c95b8bb56084dc1cf1db1407ac1e9f5c57207fbc78f54acf"
+}
